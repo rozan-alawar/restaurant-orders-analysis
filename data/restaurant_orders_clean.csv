@@ -1,0 +1,1501 @@
+order_id,order_date,order_hour,branch,channel,category,item,quantity,unit_price,total,delivery_minutes,rating,has_rating
+R10001,2025-01-01,11,Downtown,Delivery,Sides,Hummus,5,3.5,17.5,43,3,True
+R10002,2025-01-01,19,Mall,Takeaway,Main,Falafel Wrap,4,4.5,18.0,,4,True
+R10003,2025-01-01,20,Downtown,Dine-in,Main,Chicken Shawarma,3,6.5,19.5,,,False
+R10004,2025-01-01,22,University,Delivery,Main,Beef Burger,2,8.0,16.0,28,5,True
+R10005,2025-01-02,11,Mall,Delivery,Drinks,Fresh Juice,3,3.0,9.0,29,4,True
+R10006,2025-01-02,17,Downtown,Delivery,Drinks,Soft Drink,2,1.5,3.0,34,5,True
+R10007,2025-01-02,19,Downtown,Takeaway,Dessert,Kunafa,6,4.5,27.0,,4,True
+R10008,2025-01-02,20,University,Takeaway,Main,Mixed Grill,2,16.0,32.0,,5,True
+R10009,2025-01-02,21,Downtown,Takeaway,Main,Grilled Chicken Plate,1,11.0,11.0,,4,True
+R10010,2025-01-02,22,Downtown,Dine-in,Main,Mixed Grill,2,16.0,32.0,,5,True
+R10011,2025-01-02,23,Downtown,Dine-in,Main,Grilled Chicken Plate,1,11.0,11.0,,5,True
+R10012,2025-01-03,10,Mall,Dine-in,Sides,Fattoush,2,4.0,8.0,,4,True
+R10013,2025-01-03,13,Mall,Dine-in,Sides,Fattoush,2,4.0,8.0,,5,True
+R10014,2025-01-03,13,Mall,Dine-in,Main,Chicken Shawarma,2,6.5,13.0,,4,True
+R10015,2025-01-03,14,University,Delivery,Main,Mixed Grill,2,16.0,32.0,31,5,True
+R10016,2025-01-03,15,Mall,Dine-in,Dessert,Kunafa,4,4.5,18.0,,5,True
+R10017,2025-01-03,18,Mall,Takeaway,Main,Grilled Chicken Plate,3,11.0,33.0,,3,True
+R10018,2025-01-03,18,Mall,Dine-in,Main,Chicken Shawarma,2,6.5,13.0,,4,True
+R10019,2025-01-03,19,Mall,Dine-in,Sides,Hummus,1,3.5,3.5,,5,True
+R10020,2025-01-03,20,University,Takeaway,Drinks,Coffee,1,2.0,2.0,,5,True
+R10021,2025-01-03,21,University,Takeaway,Main,Mixed Grill,2,16.0,32.0,,4,True
+R10022,2025-01-03,21,University,Takeaway,Main,Falafel Wrap,2,4.5,9.0,,5,True
+R10023,2025-01-03,22,Mall,Dine-in,Main,Beef Burger,5,8.0,40.0,,4,True
+R10024,2025-01-03,22,University,Takeaway,Main,Grilled Chicken Plate,2,11.0,22.0,,4,True
+R10025,2025-01-03,23,Mall,Dine-in,Dessert,Ice Cream,3,3.0,9.0,,3,True
+R10026,2025-01-04,12,University,Dine-in,Drinks,Coffee,1,2.0,2.0,,4,True
+R10027,2025-01-04,14,Mall,Dine-in,Drinks,Fresh Juice,3,3.0,9.0,,4,True
+R10028,2025-01-04,18,Downtown,Dine-in,Drinks,Soft Drink,1,1.5,1.5,,4,True
+R10029,2025-01-04,19,Downtown,Takeaway,Dessert,Ice Cream,1,3.0,3.0,,,False
+R10030,2025-01-04,19,Downtown,Dine-in,Main,Mixed Grill,4,16.0,64.0,,5,True
+R10031,2025-01-04,20,Mall,Dine-in,Sides,Fattoush,2,4.0,8.0,,4,True
+R10032,2025-01-04,21,University,Takeaway,Main,Mixed Grill,2,16.0,32.0,,,False
+R10033,2025-01-05,12,University,Dine-in,Drinks,Coffee,1,2.0,2.0,,5,True
+R10034,2025-01-05,12,University,Takeaway,Drinks,Fresh Juice,1,3.0,3.0,,5,True
+R10035,2025-01-05,13,University,Takeaway,Sides,Fattoush,2,4.0,8.0,,5,True
+R10036,2025-01-05,20,Downtown,Takeaway,Main,Chicken Shawarma,2,6.5,13.0,,5,True
+R10037,2025-01-05,20,Downtown,Delivery,Main,Beef Burger,2,8.0,16.0,55,2,True
+R10038,2025-01-05,21,Mall,Takeaway,Drinks,Soft Drink,4,1.5,6.0,,5,True
+R10039,2025-01-05,21,Mall,Dine-in,Main,Falafel Wrap,1,4.5,4.5,,5,True
+R10040,2025-01-05,22,Mall,Dine-in,Main,Beef Burger,6,8.0,48.0,,4,True
+R10041,2025-01-06,12,Mall,Delivery,Dessert,Ice Cream,1,3.0,3.0,55,3,True
+R10042,2025-01-06,13,Downtown,Dine-in,Main,Beef Burger,2,8.0,16.0,,5,True
+R10043,2025-01-06,14,University,Delivery,Dessert,Kunafa,2,4.5,9.0,38,2,True
+R10044,2025-01-06,16,Downtown,Dine-in,Dessert,Kunafa,2,4.5,9.0,,4,True
+R10045,2025-01-06,17,Mall,Dine-in,Drinks,Fresh Juice,2,3.0,6.0,,4,True
+R10046,2025-01-06,20,Mall,Dine-in,Sides,Fries,2,2.5,5.0,,4,True
+R10047,2025-01-06,20,University,Takeaway,Main,Falafel Wrap,1,4.5,4.5,,4,True
+R10048,2025-01-07,13,Downtown,Delivery,Drinks,Fresh Juice,1,3.0,3.0,39,4,True
+R10049,2025-01-07,19,Mall,Delivery,Main,Chicken Shawarma,3,6.5,19.5,30,3,True
+R10050,2025-01-08,12,Downtown,Dine-in,Sides,Fries,1,2.5,2.5,,4,True
+R10051,2025-01-08,19,Downtown,Takeaway,Main,Falafel Wrap,3,4.5,13.5,,3,True
+R10052,2025-01-08,19,Downtown,Delivery,Main,Beef Burger,3,8.0,24.0,49,3,True
+R10053,2025-01-08,21,Mall,Dine-in,Drinks,Fresh Juice,2,3.0,6.0,,4,True
+R10054,2025-01-09,14,Mall,Dine-in,Drinks,Soft Drink,1,1.5,1.5,,5,True
+R10055,2025-01-09,17,University,Delivery,Drinks,Fresh Juice,2,3.0,6.0,25,3,True
+R10056,2025-01-09,18,Mall,Dine-in,Main,Falafel Wrap,3,4.5,13.5,,5,True
+R10057,2025-01-09,19,Mall,Takeaway,Drinks,Coffee,2,2.0,4.0,,5,True
+R10058,2025-01-09,20,Downtown,Delivery,Dessert,Kunafa,2,4.5,9.0,50,2,True
+R10059,2025-01-10,13,University,Takeaway,Main,Falafel Wrap,2,4.5,9.0,,4,True
+R10060,2025-01-10,13,University,Delivery,Drinks,Coffee,2,2.0,4.0,53,3,True
+R10061,2025-01-10,13,Downtown,Takeaway,Drinks,Fresh Juice,1,3.0,3.0,,5,True
+R10062,2025-01-10,14,Mall,Dine-in,Main,Mixed Grill,3,16.0,48.0,,4,True
+R10063,2025-01-10,17,Downtown,Dine-in,Dessert,Kunafa,4,4.5,18.0,,4,True
+R10064,2025-01-10,18,Mall,Dine-in,Main,Beef Burger,1,8.0,8.0,,4,True
+R10065,2025-01-10,19,Downtown,Dine-in,Sides,Fries,2,2.5,5.0,,5,True
+R10066,2025-01-10,19,Mall,Dine-in,Main,Falafel Wrap,5,4.5,22.5,,4,True
+R10067,2025-01-10,19,Mall,Dine-in,Main,Falafel Wrap,1,4.5,4.5,,,False
+R10068,2025-01-10,19,Downtown,Delivery,Drinks,Coffee,3,2.0,6.0,44,4,True
+R10069,2025-01-10,20,University,Takeaway,Main,Chicken Shawarma,1,6.5,6.5,,4,True
+R10070,2025-01-10,21,University,Takeaway,Main,Chicken Shawarma,1,6.5,6.5,,4,True
+R10071,2025-01-10,23,Downtown,Dine-in,Main,Chicken Shawarma,1,6.5,6.5,,5,True
+R10072,2025-01-11,12,Downtown,Dine-in,Sides,Fries,6,2.5,15.0,,5,True
+R10073,2025-01-11,13,Mall,Dine-in,Dessert,Ice Cream,3,3.0,9.0,,4,True
+R10074,2025-01-11,15,Downtown,Delivery,Drinks,Coffee,3,2.0,6.0,32,4,True
+R10075,2025-01-11,16,Mall,Takeaway,Dessert,Ice Cream,1,3.0,3.0,,4,True
+R10076,2025-01-11,17,Mall,Takeaway,Dessert,Kunafa,3,4.5,13.5,,5,True
+R10077,2025-01-11,17,Mall,Dine-in,Drinks,Fresh Juice,2,3.0,6.0,,5,True
+R10078,2025-01-11,18,Downtown,Dine-in,Dessert,Ice Cream,2,3.0,6.0,,4,True
+R10079,2025-01-11,19,Downtown,Delivery,Main,Chicken Shawarma,1,6.5,6.5,46,4,True
+R10080,2025-01-11,20,Mall,Dine-in,Drinks,Soft Drink,2,1.5,3.0,,4,True
+R10081,2025-01-11,21,Mall,Dine-in,Drinks,Coffee,3,2.0,6.0,,5,True
+R10082,2025-01-11,22,Mall,Takeaway,Main,Grilled Chicken Plate,1,11.0,11.0,,5,True
+R10083,2025-01-11,23,Mall,Takeaway,Main,Chicken Shawarma,1,6.5,6.5,,5,True
+R10084,2025-01-12,12,University,Takeaway,Main,Falafel Wrap,1,4.5,4.5,,,False
+R10085,2025-01-12,13,Downtown,Dine-in,Main,Beef Burger,1,8.0,8.0,,4,True
+R10086,2025-01-12,18,University,Dine-in,Main,Beef Burger,2,8.0,16.0,,5,True
+R10087,2025-01-12,19,Downtown,Delivery,Sides,Fries,1,2.5,2.5,49,2,True
+R10088,2025-01-12,20,University,Takeaway,Drinks,Soft Drink,1,1.5,1.5,,3,True
+R10089,2025-01-12,22,Downtown,Delivery,Main,Falafel Wrap,2,4.5,9.0,21,4,True
+R10090,2025-01-13,12,Mall,Delivery,Drinks,Fresh Juice,2,3.0,6.0,50,2,True
+R10091,2025-01-13,13,Mall,Takeaway,Main,Beef Burger,3,8.0,24.0,,5,True
+R10092,2025-01-13,15,Mall,Dine-in,Main,Grilled Chicken Plate,1,11.0,11.0,,4,True
+R10093,2025-01-13,20,Mall,Dine-in,Sides,Fattoush,1,4.0,4.0,,5,True
+R10094,2025-01-14,13,University,Takeaway,Main,Beef Burger,1,8.0,8.0,,4,True
+R10095,2025-01-14,15,Downtown,Delivery,Main,Mixed Grill,1,16.0,16.0,41,4,True
+R10096,2025-01-14,16,University,Takeaway,Sides,Hummus,1,3.5,3.5,,5,True
+R10097,2025-01-14,17,Mall,Dine-in,Drinks,Coffee,1,2.0,2.0,,4,True
+R10098,2025-01-14,19,Mall,Dine-in,Sides,Fries,2,2.5,5.0,,3,True
+R10099,2025-01-14,20,Mall,Dine-in,Main,Beef Burger,1,8.0,8.0,,4,True
+R10100,2025-01-14,20,Downtown,Takeaway,Sides,Fries,1,2.5,2.5,,4,True
+R10101,2025-01-14,23,Mall,Takeaway,Dessert,Kunafa,4,4.5,18.0,,4,True
+R10102,2025-01-14,23,Mall,Dine-in,Main,Grilled Chicken Plate,1,11.0,11.0,,,False
+R10103,2025-01-15,15,Mall,Dine-in,Main,Mixed Grill,2,16.0,32.0,,4,True
+R10104,2025-01-15,16,University,Takeaway,Drinks,Soft Drink,1,1.5,1.5,,,False
+R10105,2025-01-15,17,Mall,Takeaway,Main,Grilled Chicken Plate,2,11.0,22.0,,,False
+R10106,2025-01-15,19,Downtown,Delivery,Main,Grilled Chicken Plate,3,11.0,33.0,54,3,True
+R10107,2025-01-15,19,University,Dine-in,Sides,Hummus,1,3.5,3.5,,,False
+R10108,2025-01-15,19,Downtown,Dine-in,Dessert,Ice Cream,1,3.0,3.0,,,False
+R10109,2025-01-15,19,Mall,Dine-in,Sides,Fattoush,1,4.0,4.0,,4,True
+R10110,2025-01-15,20,Mall,Delivery,Main,Chicken Shawarma,2,6.5,13.0,57,1,True
+R10111,2025-01-15,21,University,Dine-in,Sides,Hummus,1,3.5,3.5,,4,True
+R10112,2025-01-15,21,University,Takeaway,Drinks,Soft Drink,2,1.5,3.0,,4,True
+R10113,2025-01-16,12,Downtown,Dine-in,Main,Mixed Grill,3,16.0,48.0,,5,True
+R10114,2025-01-16,12,Downtown,Dine-in,Drinks,Fresh Juice,1,3.0,3.0,,4,True
+R10115,2025-01-16,13,Downtown,Delivery,Main,Chicken Shawarma,2,6.5,13.0,59,1,True
+R10116,2025-01-16,14,Mall,Delivery,Main,Grilled Chicken Plate,3,11.0,33.0,27,3,True
+R10117,2025-01-16,14,Mall,Dine-in,Main,Falafel Wrap,4,4.5,18.0,,3,True
+R10118,2025-01-16,15,Mall,Takeaway,Sides,Hummus,3,3.5,10.5,,4,True
+R10119,2025-01-16,16,Mall,Delivery,Main,Mixed Grill,4,16.0,64.0,26,5,True
+R10120,2025-01-16,17,Downtown,Takeaway,Main,Mixed Grill,1,16.0,16.0,,5,True
+R10121,2025-01-16,18,Mall,Dine-in,Sides,Hummus,1,3.5,3.5,,5,True
+R10122,2025-01-16,19,Mall,Takeaway,Main,Chicken Shawarma,2,6.5,13.0,,3,True
+R10123,2025-01-16,19,University,Dine-in,Main,Chicken Shawarma,2,6.5,13.0,,4,True
+R10124,2025-01-16,20,Downtown,Delivery,Dessert,Kunafa,3,4.5,13.5,42,3,True
+R10125,2025-01-17,11,Mall,Dine-in,Main,Chicken Shawarma,3,6.5,19.5,,5,True
+R10126,2025-01-17,14,University,Takeaway,Main,Chicken Shawarma,1,6.5,6.5,,,False
+R10127,2025-01-17,15,University,Takeaway,Main,Beef Burger,1,8.0,8.0,,3,True
+R10128,2025-01-17,16,Downtown,Dine-in,Main,Chicken Shawarma,2,6.5,13.0,,4,True
+R10129,2025-01-17,17,Mall,Dine-in,Main,Mixed Grill,2,16.0,32.0,,5,True
+R10130,2025-01-17,18,University,Takeaway,Main,Falafel Wrap,2,4.5,9.0,,5,True
+R10131,2025-01-17,19,University,Takeaway,Main,Beef Burger,1,8.0,8.0,,4,True
+R10132,2025-01-17,19,Mall,Takeaway,Drinks,Fresh Juice,3,3.0,9.0,,3,True
+R10133,2025-01-17,20,Downtown,Dine-in,Drinks,Coffee,1,2.0,2.0,,,False
+R10134,2025-01-17,20,Downtown,Dine-in,Main,Mixed Grill,1,16.0,16.0,,4,True
+R10135,2025-01-17,21,Downtown,Takeaway,Sides,Fattoush,1,4.0,4.0,,4,True
+R10136,2025-01-17,21,University,Delivery,Dessert,Ice Cream,2,3.0,6.0,59,3,True
+R10137,2025-01-17,21,Mall,Dine-in,Drinks,Soft Drink,6,1.5,9.0,,4,True
+R10138,2025-01-17,21,Mall,Dine-in,Drinks,Fresh Juice,1,3.0,3.0,,4,True
+R10139,2025-01-17,23,Downtown,Takeaway,Dessert,Ice Cream,1,3.0,3.0,,5,True
+R10140,2025-01-18,13,University,Takeaway,Sides,Fries,2,2.5,5.0,,4,True
+R10141,2025-01-18,13,Downtown,Delivery,Drinks,Soft Drink,1,1.5,1.5,43,3,True
+R10142,2025-01-18,15,University,Dine-in,Main,Grilled Chicken Plate,1,11.0,11.0,,5,True
+R10143,2025-01-18,15,University,Delivery,Sides,Fries,1,2.5,2.5,47,2,True
+R10144,2025-01-18,16,Downtown,Takeaway,Main,Falafel Wrap,2,4.5,9.0,,,False
+R10145,2025-01-18,17,Downtown,Dine-in,Main,Chicken Shawarma,1,6.5,6.5,,5,True
+R10146,2025-01-18,20,Downtown,Delivery,Main,Beef Burger,1,8.0,8.0,43,4,True
+R10147,2025-01-18,20,University,Dine-in,Dessert,Ice Cream,3,3.0,9.0,,5,True
+R10148,2025-01-18,23,Downtown,Dine-in,Drinks,Fresh Juice,4,3.0,12.0,,4,True
+R10149,2025-01-19,18,Mall,Dine-in,Sides,Fries,6,2.5,15.0,,5,True
+R10150,2025-01-19,19,Mall,Delivery,Main,Falafel Wrap,1,4.5,4.5,50,4,True
+R10151,2025-01-19,19,Mall,Delivery,Main,Beef Burger,1,8.0,8.0,42,4,True
+R10152,2025-01-19,20,Downtown,Delivery,Main,Grilled Chicken Plate,1,11.0,11.0,49,2,True
+R10153,2025-01-19,21,Downtown,Delivery,Main,Mixed Grill,2,16.0,32.0,51,1,True
+R10154,2025-01-20,13,Mall,Dine-in,Sides,Fries,5,2.5,12.5,,4,True
+R10155,2025-01-20,13,Downtown,Dine-in,Main,Falafel Wrap,4,4.5,18.0,,5,True
+R10156,2025-01-20,16,Mall,Dine-in,Sides,Hummus,1,3.5,3.5,,5,True
+R10157,2025-01-20,18,Mall,Dine-in,Sides,Hummus,1,3.5,3.5,,,False
+R10158,2025-01-20,21,Downtown,Dine-in,Sides,Fries,3,2.5,7.5,,5,True
+R10159,2025-01-20,23,Downtown,Dine-in,Dessert,Ice Cream,2,3.0,6.0,,4,True
+R10160,2025-01-21,14,Mall,Takeaway,Sides,Fattoush,2,4.0,8.0,,4,True
+R10161,2025-01-21,18,Mall,Dine-in,Main,Falafel Wrap,1,4.5,4.5,,,False
+R10162,2025-01-21,19,Mall,Dine-in,Dessert,Ice Cream,2,3.0,6.0,,5,True
+R10163,2025-01-21,19,Mall,Dine-in,Main,Falafel Wrap,3,4.5,13.5,,4,True
+R10164,2025-01-21,20,Mall,Takeaway,Drinks,Fresh Juice,1,3.0,3.0,,4,True
+R10165,2025-01-21,21,University,Delivery,Main,Grilled Chicken Plate,3,11.0,33.0,36,5,True
+R10166,2025-01-21,21,Mall,Dine-in,Main,Beef Burger,2,8.0,16.0,,4,True
+R10167,2025-01-22,11,University,Takeaway,Main,Beef Burger,2,8.0,16.0,,,False
+R10168,2025-01-22,15,Mall,Dine-in,Drinks,Fresh Juice,4,3.0,12.0,,,False
+R10169,2025-01-22,16,Mall,Dine-in,Drinks,Fresh Juice,1,3.0,3.0,,5,True
+R10170,2025-01-22,18,Mall,Takeaway,Main,Falafel Wrap,2,4.5,9.0,,5,True
+R10171,2025-01-22,19,Mall,Dine-in,Main,Chicken Shawarma,3,6.5,19.5,,4,True
+R10172,2025-01-22,19,University,Delivery,Drinks,Fresh Juice,1,3.0,3.0,50,,False
+R10173,2025-01-22,22,Downtown,Dine-in,Main,Falafel Wrap,2,4.5,9.0,,4,True
+R10174,2025-01-22,23,University,Takeaway,Main,Chicken Shawarma,2,6.5,13.0,,,False
+R10175,2025-01-23,14,University,Delivery,Main,Beef Burger,2,8.0,16.0,45,3,True
+R10176,2025-01-23,21,University,Delivery,Main,Falafel Wrap,2,4.5,9.0,39,3,True
+R10177,2025-01-24,12,Downtown,Takeaway,Main,Beef Burger,1,8.0,8.0,,4,True
+R10178,2025-01-24,13,University,Dine-in,Main,Falafel Wrap,2,4.5,9.0,,5,True
+R10179,2025-01-24,14,University,Takeaway,Dessert,Ice Cream,1,3.0,3.0,,5,True
+R10180,2025-01-24,14,Downtown,Dine-in,Main,Falafel Wrap,1,4.5,4.5,,4,True
+R10181,2025-01-24,15,University,Takeaway,Main,Beef Burger,1,8.0,8.0,,3,True
+R10182,2025-01-24,15,University,Delivery,Main,Grilled Chicken Plate,2,11.0,22.0,41,3,True
+R10183,2025-01-24,16,Downtown,Takeaway,Dessert,Ice Cream,1,3.0,3.0,,4,True
+R10184,2025-01-24,18,University,Dine-in,Main,Falafel Wrap,1,4.5,4.5,,5,True
+R10185,2025-01-24,19,University,Delivery,Drinks,Soft Drink,3,1.5,4.5,50,2,True
+R10186,2025-01-24,20,Downtown,Takeaway,Main,Mixed Grill,4,16.0,64.0,,3,True
+R10187,2025-01-24,22,Mall,Delivery,Drinks,Coffee,2,2.0,4.0,34,4,True
+R10188,2025-01-24,22,Mall,Takeaway,Dessert,Kunafa,2,4.5,9.0,,4,True
+R10189,2025-01-25,11,Mall,Delivery,Main,Mixed Grill,1,16.0,16.0,30,5,True
+R10190,2025-01-25,12,University,Delivery,Dessert,Kunafa,3,4.5,13.5,28,4,True
+R10191,2025-01-25,12,Mall,Delivery,Drinks,Coffee,3,2.0,6.0,36,4,True
+R10192,2025-01-25,12,Downtown,Delivery,Main,Mixed Grill,2,16.0,32.0,43,3,True
+R10193,2025-01-25,13,Downtown,Takeaway,Drinks,Soft Drink,4,1.5,6.0,,5,True
+R10194,2025-01-25,13,Downtown,Dine-in,Drinks,Coffee,4,2.0,8.0,,5,True
+R10195,2025-01-25,14,Downtown,Takeaway,Main,Mixed Grill,3,16.0,48.0,,5,True
+R10196,2025-01-25,19,Downtown,Takeaway,Main,Mixed Grill,2,16.0,32.0,,3,True
+R10197,2025-01-25,19,University,Takeaway,Main,Chicken Shawarma,1,6.5,6.5,,5,True
+R10198,2025-01-26,10,Downtown,Dine-in,Main,Falafel Wrap,3,4.5,13.5,,5,True
+R10199,2025-01-26,14,Mall,Takeaway,Main,Mixed Grill,2,16.0,32.0,,4,True
+R10200,2025-01-26,16,Downtown,Takeaway,Main,Mixed Grill,2,16.0,32.0,,,False
+R10201,2025-01-26,18,Downtown,Delivery,Main,Beef Burger,2,8.0,16.0,25,3,True
+R10202,2025-01-26,20,Mall,Takeaway,Main,Mixed Grill,2,16.0,32.0,,5,True
+R10203,2025-01-26,23,University,Delivery,Drinks,Fresh Juice,2,3.0,6.0,31,4,True
+R10204,2025-01-27,12,Mall,Dine-in,Dessert,Ice Cream,1,3.0,3.0,,4,True
+R10205,2025-01-27,12,Downtown,Delivery,Dessert,Kunafa,1,4.5,4.5,31,3,True
+R10206,2025-01-27,17,Downtown,Takeaway,Main,Chicken Shawarma,5,6.5,32.5,,4,True
+R10207,2025-01-27,17,Downtown,Takeaway,Main,Falafel Wrap,2,4.5,9.0,,4,True
+R10208,2025-01-27,19,Mall,Takeaway,Dessert,Ice Cream,1,3.0,3.0,,5,True
+R10209,2025-01-27,19,Mall,Delivery,Drinks,Soft Drink,2,1.5,3.0,33,5,True
+R10210,2025-01-27,20,University,Dine-in,Dessert,Kunafa,1,4.5,4.5,,4,True
+R10211,2025-01-27,20,Downtown,Dine-in,Main,Grilled Chicken Plate,2,11.0,22.0,,5,True
+R10212,2025-01-27,21,University,Takeaway,Dessert,Ice Cream,1,3.0,3.0,,4,True
+R10213,2025-01-27,22,Downtown,Dine-in,Main,Chicken Shawarma,5,6.5,32.5,,4,True
+R10214,2025-01-27,23,Mall,Dine-in,Drinks,Fresh Juice,3,3.0,9.0,,4,True
+R10215,2025-01-28,14,University,Takeaway,Dessert,Ice Cream,1,3.0,3.0,,5,True
+R10216,2025-01-28,16,Downtown,Dine-in,Drinks,Coffee,4,2.0,8.0,,,False
+R10217,2025-01-28,18,University,Takeaway,Drinks,Soft Drink,1,1.5,1.5,,5,True
+R10218,2025-01-28,19,University,Takeaway,Main,Falafel Wrap,1,4.5,4.5,,4,True
+R10219,2025-01-28,21,Downtown,Dine-in,Dessert,Ice Cream,2,3.0,6.0,,4,True
+R10220,2025-01-29,13,Mall,Dine-in,Sides,Fries,1,2.5,2.5,,,False
+R10221,2025-01-29,14,Downtown,Dine-in,Main,Grilled Chicken Plate,1,11.0,11.0,,5,True
+R10222,2025-01-29,16,Mall,Delivery,Dessert,Kunafa,2,4.5,9.0,53,2,True
+R10223,2025-01-29,17,Downtown,Dine-in,Main,Mixed Grill,1,16.0,16.0,,5,True
+R10224,2025-01-29,19,Mall,Delivery,Drinks,Coffee,4,2.0,8.0,53,2,True
+R10225,2025-01-30,12,Downtown,Takeaway,Drinks,Fresh Juice,2,3.0,6.0,,,False
+R10226,2025-01-30,13,Mall,Delivery,Sides,Fries,1,2.5,2.5,48,3,True
+R10227,2025-01-30,14,University,Takeaway,Sides,Hummus,1,3.5,3.5,,4,True
+R10228,2025-01-30,14,University,Takeaway,Main,Chicken Shawarma,1,6.5,6.5,,4,True
+R10229,2025-01-30,16,University,Dine-in,Main,Beef Burger,2,8.0,16.0,,5,True
+R10230,2025-01-30,19,Mall,Dine-in,Main,Beef Burger,2,8.0,16.0,,,False
+R10231,2025-01-30,20,University,Dine-in,Drinks,Coffee,1,2.0,2.0,,5,True
+R10232,2025-01-30,20,Mall,Dine-in,Sides,Fattoush,1,4.0,4.0,,4,True
+R10233,2025-01-30,21,Mall,Delivery,Drinks,Coffee,6,2.0,12.0,62,1,True
+R10234,2025-01-30,22,Downtown,Takeaway,Main,Beef Burger,2,8.0,16.0,,4,True
+R10235,2025-01-31,14,Downtown,Takeaway,Main,Mixed Grill,1,16.0,16.0,,4,True
+R10236,2025-01-31,15,Downtown,Dine-in,Main,Grilled Chicken Plate,3,11.0,33.0,,5,True
+R10237,2025-01-31,18,Downtown,Dine-in,Sides,Fattoush,2,4.0,8.0,,5,True
+R10238,2025-01-31,19,Downtown,Delivery,Main,Falafel Wrap,1,4.5,4.5,40,5,True
+R10239,2025-01-31,19,Mall,Takeaway,Sides,Fries,2,2.5,5.0,,4,True
+R10240,2025-01-31,19,University,Takeaway,Dessert,Kunafa,2,4.5,9.0,,4,True
+R10241,2025-01-31,21,Mall,Dine-in,Dessert,Ice Cream,2,3.0,6.0,,4,True
+R10242,2025-01-31,21,Mall,Delivery,Main,Beef Burger,1,8.0,8.0,45,4,True
+R10243,2025-01-31,22,Mall,Takeaway,Main,Mixed Grill,3,16.0,48.0,,5,True
+R10244,2025-02-01,12,University,Dine-in,Main,Falafel Wrap,1,4.5,4.5,,5,True
+R10245,2025-02-01,13,Downtown,Dine-in,Sides,Fattoush,1,4.0,4.0,,5,True
+R10246,2025-02-01,15,Mall,Dine-in,Main,Mixed Grill,4,16.0,64.0,,5,True
+R10247,2025-02-01,18,Downtown,Dine-in,Sides,Fries,2,2.5,5.0,,4,True
+R10248,2025-02-01,18,Mall,Dine-in,Drinks,Fresh Juice,1,3.0,3.0,,4,True
+R10249,2025-02-01,20,Downtown,Delivery,Main,Beef Burger,1,8.0,8.0,43,3,True
+R10250,2025-02-02,13,Downtown,Takeaway,Drinks,Coffee,2,2.0,4.0,,4,True
+R10251,2025-02-02,14,University,Takeaway,Sides,Fattoush,2,4.0,8.0,,5,True
+R10252,2025-02-02,20,University,Takeaway,Main,Falafel Wrap,1,4.5,4.5,,4,True
+R10253,2025-02-02,22,Downtown,Delivery,Dessert,Ice Cream,1,3.0,3.0,34,3,True
+R10254,2025-02-03,13,Mall,Dine-in,Drinks,Soft Drink,1,1.5,1.5,,4,True
+R10255,2025-02-03,14,Mall,Dine-in,Sides,Fries,5,2.5,12.5,,4,True
+R10256,2025-02-03,16,Mall,Dine-in,Drinks,Coffee,3,2.0,6.0,,4,True
+R10257,2025-02-03,17,Mall,Takeaway,Drinks,Coffee,2,2.0,4.0,,4,True
+R10258,2025-02-03,21,University,Dine-in,Dessert,Ice Cream,2,3.0,6.0,,4,True
+R10259,2025-02-03,21,University,Delivery,Main,Beef Burger,1,8.0,8.0,40,3,True
+R10260,2025-02-04,12,University,Takeaway,Drinks,Soft Drink,1,1.5,1.5,,,False
+R10261,2025-02-04,13,Mall,Dine-in,Drinks,Fresh Juice,1,3.0,3.0,,4,True
+R10262,2025-02-04,13,Mall,Dine-in,Sides,Hummus,2,3.5,7.0,,5,True
+R10263,2025-02-04,15,Mall,Dine-in,Drinks,Coffee,1,2.0,2.0,,5,True
+R10264,2025-02-04,18,University,Delivery,Main,Grilled Chicken Plate,2,11.0,22.0,30,4,True
+R10265,2025-02-04,19,Downtown,Delivery,Drinks,Fresh Juice,4,3.0,12.0,50,3,True
+R10266,2025-02-04,20,University,Dine-in,Sides,Fries,1,2.5,2.5,,3,True
+R10267,2025-02-04,20,Mall,Dine-in,Main,Mixed Grill,3,16.0,48.0,,5,True
+R10268,2025-02-04,22,Downtown,Takeaway,Sides,Fries,6,2.5,15.0,,5,True
+R10269,2025-02-05,12,Downtown,Delivery,Main,Grilled Chicken Plate,3,11.0,33.0,46,3,True
+R10270,2025-02-05,14,Downtown,Takeaway,Main,Falafel Wrap,4,4.5,18.0,,3,True
+R10271,2025-02-05,20,Downtown,Delivery,Drinks,Fresh Juice,1,3.0,3.0,50,3,True
+R10272,2025-02-06,11,Mall,Dine-in,Drinks,Soft Drink,1,1.5,1.5,,5,True
+R10273,2025-02-06,13,Mall,Delivery,Sides,Fries,2,2.5,5.0,23,5,True
+R10274,2025-02-06,20,University,Takeaway,Main,Grilled Chicken Plate,2,11.0,22.0,,3,True
+R10275,2025-02-06,21,Downtown,Dine-in,Main,Falafel Wrap,1,4.5,4.5,,4,True
+R10276,2025-02-07,10,Downtown,Delivery,Main,Falafel Wrap,1,4.5,4.5,33,4,True
+R10277,2025-02-07,13,Mall,Delivery,Dessert,Kunafa,3,4.5,13.5,24,5,True
+R10278,2025-02-07,14,Mall,Dine-in,Main,Beef Burger,2,8.0,16.0,,5,True
+R10279,2025-02-07,16,University,Dine-in,Drinks,Coffee,1,2.0,2.0,,4,True
+R10280,2025-02-07,17,Mall,Dine-in,Drinks,Coffee,2,2.0,4.0,,4,True
+R10281,2025-02-07,17,Downtown,Takeaway,Sides,Hummus,1,3.5,3.5,,4,True
+R10282,2025-02-07,17,Mall,Takeaway,Drinks,Coffee,3,2.0,6.0,,4,True
+R10283,2025-02-07,18,Downtown,Dine-in,Drinks,Coffee,1,2.0,2.0,,5,True
+R10284,2025-02-07,18,Downtown,Dine-in,Sides,Fattoush,1,4.0,4.0,,4,True
+R10285,2025-02-07,20,Downtown,Delivery,Main,Beef Burger,2,8.0,16.0,30,5,True
+R10286,2025-02-07,21,Downtown,Dine-in,Sides,Fries,2,2.5,5.0,,5,True
+R10287,2025-02-07,21,Downtown,Delivery,Drinks,Coffee,2,2.0,4.0,48,3,True
+R10288,2025-02-08,12,University,Takeaway,Drinks,Soft Drink,2,1.5,3.0,,5,True
+R10289,2025-02-08,13,Downtown,Dine-in,Main,Mixed Grill,2,16.0,32.0,,4,True
+R10290,2025-02-08,13,University,Dine-in,Sides,Hummus,2,3.5,7.0,,4,True
+R10291,2025-02-08,14,Downtown,Dine-in,Drinks,Soft Drink,2,1.5,3.0,,4,True
+R10292,2025-02-08,14,Mall,Takeaway,Main,Falafel Wrap,1,4.5,4.5,,5,True
+R10293,2025-02-08,15,Mall,Dine-in,Sides,Fries,1,2.5,2.5,,5,True
+R10294,2025-02-08,17,Mall,Dine-in,Sides,Hummus,2,3.5,7.0,,5,True
+R10295,2025-02-08,18,University,Takeaway,Drinks,Soft Drink,1,1.5,1.5,,4,True
+R10296,2025-02-08,20,Mall,Dine-in,Drinks,Fresh Juice,2,3.0,6.0,,4,True
+R10297,2025-02-08,20,Mall,Delivery,Sides,Hummus,2,3.5,7.0,19,5,True
+R10298,2025-02-08,20,University,Delivery,Sides,Fries,2,2.5,5.0,48,3,True
+R10299,2025-02-08,22,Downtown,Delivery,Main,Chicken Shawarma,2,6.5,13.0,32,4,True
+R10300,2025-02-09,12,Mall,Dine-in,Main,Chicken Shawarma,1,6.5,6.5,,4,True
+R10301,2025-02-09,13,Mall,Delivery,Dessert,Ice Cream,2,3.0,6.0,62,1,True
+R10302,2025-02-09,13,Downtown,Dine-in,Dessert,Kunafa,3,4.5,13.5,,5,True
+R10303,2025-02-09,13,Mall,Delivery,Dessert,Kunafa,2,4.5,9.0,36,4,True
+R10304,2025-02-09,17,Downtown,Delivery,Drinks,Coffee,3,2.0,6.0,37,3,True
+R10305,2025-02-09,17,Mall,Dine-in,Sides,Fattoush,4,4.0,16.0,,5,True
+R10306,2025-02-09,19,University,Dine-in,Drinks,Fresh Juice,1,3.0,3.0,,4,True
+R10307,2025-02-09,20,Mall,Takeaway,Dessert,Ice Cream,2,3.0,6.0,,4,True
+R10308,2025-02-09,21,Mall,Delivery,Dessert,Kunafa,2,4.5,9.0,35,3,True
+R10309,2025-02-10,11,University,Delivery,Dessert,Kunafa,1,4.5,4.5,46,3,True
+R10310,2025-02-10,13,Mall,Takeaway,Sides,Fattoush,4,4.0,16.0,,5,True
+R10311,2025-02-10,14,Mall,Takeaway,Main,Grilled Chicken Plate,2,11.0,22.0,,4,True
+R10312,2025-02-10,17,Downtown,Dine-in,Sides,Fattoush,3,4.0,12.0,,5,True
+R10313,2025-02-10,21,Mall,Dine-in,Sides,Fries,6,2.5,15.0,,4,True
+R10314,2025-02-11,12,Downtown,Dine-in,Dessert,Kunafa,1,4.5,4.5,,,False
+R10315,2025-02-11,12,University,Takeaway,Dessert,Ice Cream,1,3.0,3.0,,5,True
+R10316,2025-02-11,13,Mall,Dine-in,Main,Grilled Chicken Plate,1,11.0,11.0,,4,True
+R10317,2025-02-11,13,Mall,Dine-in,Sides,Hummus,2,3.5,7.0,,5,True
+R10318,2025-02-11,13,Downtown,Delivery,Main,Chicken Shawarma,1,6.5,6.5,59,,False
+R10319,2025-02-11,17,University,Dine-in,Main,Falafel Wrap,2,4.5,9.0,,5,True
+R10320,2025-02-11,19,Downtown,Takeaway,Main,Beef Burger,2,8.0,16.0,,4,True
+R10321,2025-02-11,20,Mall,Dine-in,Dessert,Ice Cream,2,3.0,6.0,,3,True
+R10322,2025-02-11,21,University,Takeaway,Main,Mixed Grill,1,16.0,16.0,,5,True
+R10323,2025-02-11,21,University,Delivery,Sides,Fattoush,2,4.0,8.0,61,2,True
+R10324,2025-02-11,21,University,Takeaway,Main,Chicken Shawarma,2,6.5,13.0,,5,True
+R10325,2025-02-11,22,Mall,Takeaway,Sides,Fattoush,4,4.0,16.0,,3,True
+R10326,2025-02-11,23,Mall,Dine-in,Dessert,Kunafa,6,4.5,27.0,,5,True
+R10327,2025-02-12,12,Mall,Dine-in,Drinks,Coffee,2,2.0,4.0,,4,True
+R10328,2025-02-12,12,University,Takeaway,Drinks,Soft Drink,2,1.5,3.0,,4,True
+R10329,2025-02-12,13,Downtown,Dine-in,Main,Chicken Shawarma,2,6.5,13.0,,4,True
+R10330,2025-02-12,13,Mall,Delivery,Main,Falafel Wrap,3,4.5,13.5,37,3,True
+R10331,2025-02-12,13,Mall,Delivery,Drinks,Coffee,2,2.0,4.0,32,4,True
+R10332,2025-02-12,14,Downtown,Takeaway,Dessert,Kunafa,5,4.5,22.5,,5,True
+R10333,2025-02-12,14,Mall,Dine-in,Dessert,Kunafa,1,4.5,4.5,,3,True
+R10334,2025-02-12,14,Mall,Dine-in,Drinks,Fresh Juice,5,3.0,15.0,,4,True
+R10335,2025-02-12,18,Mall,Dine-in,Dessert,Kunafa,4,4.5,18.0,,5,True
+R10336,2025-02-12,18,Mall,Dine-in,Main,Beef Burger,1,8.0,8.0,,4,True
+R10337,2025-02-12,18,Downtown,Delivery,Sides,Fattoush,2,4.0,8.0,41,3,True
+R10338,2025-02-12,20,Downtown,Delivery,Sides,Hummus,2,3.5,7.0,32,3,True
+R10339,2025-02-12,20,Mall,Dine-in,Drinks,Coffee,3,2.0,6.0,,,False
+R10340,2025-02-12,21,Mall,Dine-in,Main,Mixed Grill,1,16.0,16.0,,5,True
+R10341,2025-02-13,16,Downtown,Dine-in,Drinks,Coffee,5,2.0,10.0,,5,True
+R10342,2025-02-13,19,Mall,Delivery,Drinks,Coffee,2,2.0,4.0,38,4,True
+R10343,2025-02-13,21,Mall,Dine-in,Main,Mixed Grill,2,16.0,32.0,,5,True
+R10344,2025-02-13,23,Downtown,Delivery,Drinks,Soft Drink,3,1.5,4.5,38,,False
+R10345,2025-02-14,19,University,Takeaway,Main,Grilled Chicken Plate,1,11.0,11.0,,4,True
+R10346,2025-02-14,20,Mall,Delivery,Drinks,Coffee,1,2.0,2.0,48,3,True
+R10347,2025-02-14,21,University,Takeaway,Dessert,Ice Cream,1,3.0,3.0,,5,True
+R10348,2025-02-14,23,University,Delivery,Drinks,Coffee,3,2.0,6.0,14,5,True
+R10349,2025-02-15,11,Mall,Dine-in,Sides,Fattoush,1,4.0,4.0,,3,True
+R10350,2025-02-15,16,Downtown,Takeaway,Main,Mixed Grill,1,16.0,16.0,,4,True
+R10351,2025-02-15,19,Downtown,Dine-in,Main,Chicken Shawarma,1,6.5,6.5,,5,True
+R10352,2025-02-15,19,University,Takeaway,Main,Mixed Grill,1,16.0,16.0,,5,True
+R10353,2025-02-15,21,Downtown,Dine-in,Dessert,Ice Cream,1,3.0,3.0,,4,True
+R10354,2025-02-16,10,University,Takeaway,Sides,Fries,1,2.5,2.5,,4,True
+R10355,2025-02-16,13,Mall,Dine-in,Sides,Fattoush,1,4.0,4.0,,4,True
+R10356,2025-02-16,14,Mall,Takeaway,Dessert,Ice Cream,2,3.0,6.0,,4,True
+R10357,2025-02-16,14,Downtown,Delivery,Main,Mixed Grill,3,16.0,48.0,43,4,True
+R10358,2025-02-16,14,Mall,Takeaway,Main,Grilled Chicken Plate,4,11.0,44.0,,5,True
+R10359,2025-02-16,17,Mall,Dine-in,Main,Beef Burger,1,8.0,8.0,,3,True
+R10360,2025-02-16,18,Mall,Dine-in,Drinks,Fresh Juice,1,3.0,3.0,,4,True
+R10361,2025-02-16,20,University,Delivery,Drinks,Coffee,2,2.0,4.0,41,3,True
+R10362,2025-02-16,23,Downtown,Delivery,Dessert,Ice Cream,2,3.0,6.0,55,3,True
+R10363,2025-02-17,13,University,Delivery,Dessert,Ice Cream,2,3.0,6.0,30,4,True
+R10364,2025-02-17,18,Mall,Delivery,Main,Falafel Wrap,2,4.5,9.0,30,,False
+R10365,2025-02-17,20,University,Takeaway,Drinks,Fresh Juice,2,3.0,6.0,,3,True
+R10366,2025-02-18,13,University,Delivery,Dessert,Kunafa,3,4.5,13.5,16,4,True
+R10367,2025-02-18,13,Downtown,Dine-in,Drinks,Soft Drink,1,1.5,1.5,,4,True
+R10368,2025-02-18,20,Mall,Dine-in,Main,Mixed Grill,1,16.0,16.0,,4,True
+R10369,2025-02-18,20,Mall,Takeaway,Drinks,Coffee,6,2.0,12.0,,4,True
+R10370,2025-02-18,22,University,Takeaway,Drinks,Coffee,1,2.0,2.0,,4,True
+R10371,2025-02-18,23,University,Dine-in,Drinks,Coffee,1,2.0,2.0,,4,True
+R10372,2025-02-18,23,University,Takeaway,Drinks,Fresh Juice,1,3.0,3.0,,4,True
+R10373,2025-02-19,15,University,Takeaway,Sides,Fattoush,1,4.0,4.0,,5,True
+R10374,2025-02-19,18,University,Delivery,Main,Chicken Shawarma,1,6.5,6.5,36,4,True
+R10375,2025-02-19,19,Mall,Dine-in,Main,Beef Burger,2,8.0,16.0,,,False
+R10376,2025-02-19,21,Downtown,Dine-in,Drinks,Coffee,1,2.0,2.0,,5,True
+R10377,2025-02-19,22,Mall,Dine-in,Main,Chicken Shawarma,3,6.5,19.5,,4,True
+R10378,2025-02-19,22,Downtown,Takeaway,Main,Falafel Wrap,1,4.5,4.5,,5,True
+R10379,2025-02-19,23,Mall,Delivery,Drinks,Coffee,2,2.0,4.0,35,5,True
+R10380,2025-02-20,12,University,Delivery,Drinks,Soft Drink,1,1.5,1.5,42,3,True
+R10381,2025-02-20,13,University,Delivery,Main,Mixed Grill,2,16.0,32.0,40,3,True
+R10382,2025-02-20,13,Mall,Dine-in,Main,Beef Burger,4,8.0,32.0,,3,True
+R10383,2025-02-20,18,University,Delivery,Main,Beef Burger,3,8.0,24.0,39,2,True
+R10384,2025-02-20,20,University,Dine-in,Main,Grilled Chicken Plate,2,11.0,22.0,,4,True
+R10385,2025-02-21,10,Downtown,Dine-in,Sides,Fries,1,2.5,2.5,,5,True
+R10386,2025-02-21,10,Downtown,Delivery,Main,Beef Burger,7,8.0,56.0,41,3,True
+R10387,2025-02-21,12,Mall,Takeaway,Dessert,Ice Cream,2,3.0,6.0,,5,True
+R10388,2025-02-21,12,Mall,Takeaway,Main,Falafel Wrap,1,4.5,4.5,,4,True
+R10389,2025-02-21,13,University,Dine-in,Drinks,Coffee,1,2.0,2.0,,,False
+R10390,2025-02-21,13,Mall,Delivery,Sides,Hummus,3,3.5,10.5,43,2,True
+R10391,2025-02-21,14,Downtown,Dine-in,Dessert,Ice Cream,3,3.0,9.0,,4,True
+R10392,2025-02-21,15,Downtown,Dine-in,Sides,Fattoush,4,4.0,16.0,,4,True
+R10393,2025-02-21,17,University,Takeaway,Drinks,Fresh Juice,3,3.0,9.0,,,False
+R10394,2025-02-21,20,Downtown,Takeaway,Drinks,Coffee,3,2.0,6.0,,4,True
+R10395,2025-02-21,20,University,Dine-in,Main,Falafel Wrap,1,4.5,4.5,,5,True
+R10396,2025-02-21,21,Downtown,Takeaway,Main,Beef Burger,2,8.0,16.0,,5,True
+R10397,2025-02-21,21,Downtown,Takeaway,Main,Grilled Chicken Plate,2,11.0,22.0,,4,True
+R10398,2025-02-21,23,University,Takeaway,Main,Grilled Chicken Plate,1,11.0,11.0,,4,True
+R10399,2025-02-21,23,Downtown,Dine-in,Drinks,Soft Drink,5,1.5,7.5,,4,True
+R10400,2025-02-22,10,University,Delivery,Drinks,Fresh Juice,1,3.0,3.0,47,2,True
+R10401,2025-02-22,11,Mall,Dine-in,Main,Falafel Wrap,2,4.5,9.0,,5,True
+R10402,2025-02-22,11,Downtown,Delivery,Drinks,Soft Drink,4,1.5,6.0,25,,False
+R10403,2025-02-22,12,Downtown,Delivery,Main,Grilled Chicken Plate,2,11.0,22.0,29,4,True
+R10404,2025-02-22,13,Downtown,Takeaway,Main,Beef Burger,1,8.0,8.0,,5,True
+R10405,2025-02-22,14,Downtown,Dine-in,Dessert,Kunafa,4,4.5,18.0,,5,True
+R10406,2025-02-22,18,University,Dine-in,Sides,Fattoush,1,4.0,4.0,,4,True
+R10407,2025-02-22,20,University,Takeaway,Main,Beef Burger,1,8.0,8.0,,4,True
+R10408,2025-02-22,20,University,Dine-in,Main,Grilled Chicken Plate,1,11.0,11.0,,4,True
+R10409,2025-02-22,22,Downtown,Takeaway,Drinks,Soft Drink,2,1.5,3.0,,4,True
+R10410,2025-02-22,22,Downtown,Dine-in,Drinks,Fresh Juice,2,3.0,6.0,,4,True
+R10411,2025-02-23,12,Downtown,Dine-in,Sides,Hummus,2,3.5,7.0,,5,True
+R10412,2025-02-23,14,Downtown,Delivery,Main,Grilled Chicken Plate,3,11.0,33.0,32,4,True
+R10413,2025-02-23,14,Mall,Dine-in,Sides,Fries,5,2.5,12.5,,4,True
+R10414,2025-02-23,16,Mall,Dine-in,Main,Mixed Grill,2,16.0,32.0,,4,True
+R10415,2025-02-23,19,University,Takeaway,Drinks,Coffee,1,2.0,2.0,,4,True
+R10416,2025-02-23,20,Mall,Dine-in,Dessert,Kunafa,2,4.5,9.0,,5,True
+R10417,2025-02-23,20,University,Dine-in,Dessert,Ice Cream,2,3.0,6.0,,5,True
+R10418,2025-02-23,22,Mall,Dine-in,Sides,Fattoush,3,4.0,12.0,,,False
+R10419,2025-02-24,13,Mall,Dine-in,Main,Chicken Shawarma,1,6.5,6.5,,5,True
+R10420,2025-02-24,18,Mall,Dine-in,Drinks,Coffee,2,2.0,4.0,,5,True
+R10421,2025-02-24,20,University,Takeaway,Main,Falafel Wrap,1,4.5,4.5,,5,True
+R10422,2025-02-24,20,University,Dine-in,Main,Grilled Chicken Plate,3,11.0,33.0,,4,True
+R10423,2025-02-24,22,Mall,Dine-in,Dessert,Ice Cream,2,3.0,6.0,,5,True
+R10424,2025-02-24,22,Mall,Takeaway,Main,Chicken Shawarma,2,6.5,13.0,,4,True
+R10425,2025-02-24,23,Downtown,Dine-in,Main,Beef Burger,2,8.0,16.0,,5,True
+R10426,2025-02-25,13,Downtown,Dine-in,Drinks,Soft Drink,3,1.5,4.5,,4,True
+R10427,2025-02-25,14,Downtown,Dine-in,Main,Falafel Wrap,3,4.5,13.5,,5,True
+R10428,2025-02-25,18,Mall,Delivery,Dessert,Ice Cream,2,3.0,6.0,51,,False
+R10429,2025-02-25,19,Mall,Dine-in,Main,Grilled Chicken Plate,1,11.0,11.0,,5,True
+R10430,2025-02-25,19,University,Takeaway,Main,Mixed Grill,1,16.0,16.0,,3,True
+R10431,2025-02-25,20,University,Takeaway,Sides,Hummus,1,3.5,3.5,,,False
+R10432,2025-02-25,22,University,Dine-in,Drinks,Fresh Juice,2,3.0,6.0,,5,True
+R10433,2025-02-25,22,University,Delivery,Main,Grilled Chicken Plate,2,11.0,22.0,46,2,True
+R10434,2025-02-26,13,Mall,Dine-in,Drinks,Fresh Juice,1,3.0,3.0,,5,True
+R10435,2025-02-26,14,University,Takeaway,Dessert,Kunafa,2,4.5,9.0,,,False
+R10436,2025-02-26,15,University,Dine-in,Main,Falafel Wrap,2,4.5,9.0,,4,True
+R10437,2025-02-26,19,Downtown,Takeaway,Main,Grilled Chicken Plate,2,11.0,22.0,,5,True
+R10438,2025-02-26,20,Downtown,Dine-in,Main,Beef Burger,1,8.0,8.0,,5,True
+R10439,2025-02-26,21,Downtown,Delivery,Drinks,Fresh Juice,6,3.0,18.0,45,2,True
+R10440,2025-02-26,22,University,Dine-in,Main,Grilled Chicken Plate,2,11.0,22.0,,5,True
+R10441,2025-02-27,10,Mall,Dine-in,Main,Grilled Chicken Plate,4,11.0,44.0,,4,True
+R10442,2025-02-27,14,Downtown,Dine-in,Main,Grilled Chicken Plate,5,11.0,55.0,,5,True
+R10443,2025-02-27,14,University,Takeaway,Drinks,Soft Drink,1,1.5,1.5,,4,True
+R10444,2025-02-27,15,Mall,Delivery,Sides,Fattoush,1,4.0,4.0,45,3,True
+R10445,2025-02-27,17,Downtown,Delivery,Dessert,Ice Cream,1,3.0,3.0,59,2,True
+R10446,2025-02-27,19,Downtown,Delivery,Dessert,Ice Cream,1,3.0,3.0,57,2,True
+R10447,2025-02-27,19,Downtown,Delivery,Main,Grilled Chicken Plate,3,11.0,33.0,29,5,True
+R10448,2025-02-27,22,University,Takeaway,Drinks,Coffee,1,2.0,2.0,,4,True
+R10449,2025-02-27,23,Downtown,Delivery,Drinks,Coffee,1,2.0,2.0,38,3,True
+R10450,2025-02-28,11,University,Takeaway,Dessert,Ice Cream,1,3.0,3.0,,5,True
+R10451,2025-02-28,12,Mall,Dine-in,Sides,Hummus,3,3.5,10.5,,,False
+R10452,2025-02-28,13,University,Takeaway,Drinks,Coffee,1,2.0,2.0,,5,True
+R10453,2025-02-28,13,Mall,Takeaway,Sides,Hummus,2,3.5,7.0,,5,True
+R10454,2025-02-28,13,Downtown,Delivery,Main,Mixed Grill,5,16.0,80.0,25,5,True
+R10455,2025-02-28,17,Mall,Dine-in,Sides,Fattoush,1,4.0,4.0,,4,True
+R10456,2025-02-28,18,University,Takeaway,Main,Grilled Chicken Plate,2,11.0,22.0,,5,True
+R10457,2025-02-28,20,Downtown,Delivery,Drinks,Soft Drink,1,1.5,1.5,43,3,True
+R10458,2025-02-28,20,University,Takeaway,Sides,Hummus,2,3.5,7.0,,5,True
+R10459,2025-02-28,22,University,Delivery,Drinks,Fresh Juice,2,3.0,6.0,34,4,True
+R10460,2025-03-01,13,University,Delivery,Main,Mixed Grill,2,16.0,32.0,45,4,True
+R10461,2025-03-01,14,Mall,Takeaway,Sides,Fries,4,2.5,10.0,,3,True
+R10462,2025-03-01,15,University,Takeaway,Sides,Fries,3,2.5,7.5,,4,True
+R10463,2025-03-01,15,Mall,Dine-in,Main,Mixed Grill,4,16.0,64.0,,4,True
+R10464,2025-03-01,19,Mall,Takeaway,Main,Chicken Shawarma,3,6.5,19.5,,4,True
+R10465,2025-03-01,19,Downtown,Delivery,Drinks,Soft Drink,6,1.5,9.0,60,,False
+R10466,2025-03-01,19,Downtown,Delivery,Sides,Fattoush,2,4.0,8.0,51,2,True
+R10467,2025-03-01,19,University,Takeaway,Drinks,Fresh Juice,1,3.0,3.0,,4,True
+R10468,2025-03-02,13,Mall,Delivery,Main,Falafel Wrap,3,4.5,13.5,18,5,True
+R10469,2025-03-02,13,University,Takeaway,Main,Grilled Chicken Plate,2,11.0,22.0,,4,True
+R10470,2025-03-02,13,Downtown,Takeaway,Dessert,Kunafa,2,4.5,9.0,,4,True
+R10471,2025-03-02,19,Downtown,Delivery,Main,Chicken Shawarma,2,6.5,13.0,18,,False
+R10472,2025-03-03,13,University,Dine-in,Main,Chicken Shawarma,1,6.5,6.5,,,False
+R10473,2025-03-03,13,Downtown,Dine-in,Dessert,Ice Cream,3,3.0,9.0,,3,True
+R10474,2025-03-03,15,Mall,Takeaway,Drinks,Soft Drink,2,1.5,3.0,,5,True
+R10475,2025-03-03,18,University,Delivery,Main,Mixed Grill,2,16.0,32.0,20,4,True
+R10476,2025-03-03,20,Mall,Dine-in,Main,Mixed Grill,1,16.0,16.0,,5,True
+R10477,2025-03-03,20,University,Dine-in,Main,Chicken Shawarma,1,6.5,6.5,,4,True
+R10478,2025-03-03,21,Downtown,Delivery,Drinks,Soft Drink,1,1.5,1.5,59,2,True
+R10479,2025-03-04,12,Mall,Dine-in,Main,Falafel Wrap,1,4.5,4.5,,4,True
+R10480,2025-03-04,13,Mall,Dine-in,Main,Grilled Chicken Plate,2,11.0,22.0,,4,True
+R10481,2025-03-04,19,University,Takeaway,Main,Chicken Shawarma,2,6.5,13.0,,4,True
+R10482,2025-03-04,19,Mall,Dine-in,Sides,Fries,1,2.5,2.5,,4,True
+R10483,2025-03-04,20,Downtown,Delivery,Dessert,Kunafa,3,4.5,13.5,36,3,True
+R10484,2025-03-04,22,Downtown,Delivery,Main,Chicken Shawarma,2,6.5,13.0,40,4,True
+R10485,2025-03-05,12,Mall,Dine-in,Drinks,Fresh Juice,4,3.0,12.0,,5,True
+R10486,2025-03-05,13,University,Delivery,Dessert,Ice Cream,2,3.0,6.0,21,4,True
+R10487,2025-03-05,15,Mall,Delivery,Dessert,Kunafa,2,4.5,9.0,42,3,True
+R10488,2025-03-05,19,Downtown,Delivery,Dessert,Kunafa,2,4.5,9.0,57,1,True
+R10489,2025-03-05,20,Downtown,Delivery,Main,Falafel Wrap,3,4.5,13.5,39,,False
+R10490,2025-03-05,20,Downtown,Dine-in,Drinks,Fresh Juice,1,3.0,3.0,,3,True
+R10491,2025-03-06,12,Mall,Dine-in,Drinks,Fresh Juice,3,3.0,9.0,,5,True
+R10492,2025-03-06,12,Mall,Takeaway,Main,Grilled Chicken Plate,2,11.0,22.0,,4,True
+R10493,2025-03-06,12,Downtown,Takeaway,Main,Mixed Grill,1,16.0,16.0,,4,True
+R10494,2025-03-06,12,Mall,Takeaway,Main,Falafel Wrap,1,4.5,4.5,,4,True
+R10495,2025-03-06,13,Downtown,Dine-in,Sides,Hummus,2,3.5,7.0,,4,True
+R10496,2025-03-06,14,Downtown,Dine-in,Main,Falafel Wrap,2,4.5,9.0,,4,True
+R10497,2025-03-06,16,Mall,Dine-in,Main,Mixed Grill,2,16.0,32.0,,5,True
+R10498,2025-03-06,18,University,Delivery,Dessert,Ice Cream,3,3.0,9.0,39,4,True
+R10499,2025-03-06,19,Downtown,Takeaway,Main,Falafel Wrap,2,4.5,9.0,,3,True
+R10500,2025-03-06,19,Downtown,Takeaway,Main,Beef Burger,3,8.0,24.0,,3,True
+R10501,2025-03-06,20,Downtown,Takeaway,Dessert,Ice Cream,1,3.0,3.0,,4,True
+R10502,2025-03-06,20,Mall,Dine-in,Main,Chicken Shawarma,3,6.5,19.5,,5,True
+R10503,2025-03-06,21,Mall,Dine-in,Drinks,Fresh Juice,1,3.0,3.0,,4,True
+R10504,2025-03-06,21,Mall,Dine-in,Main,Chicken Shawarma,2,6.5,13.0,,4,True
+R10505,2025-03-06,22,Downtown,Dine-in,Dessert,Ice Cream,2,3.0,6.0,,5,True
+R10506,2025-03-06,22,Downtown,Dine-in,Main,Grilled Chicken Plate,2,11.0,22.0,,4,True
+R10507,2025-03-07,12,Mall,Dine-in,Main,Chicken Shawarma,3,6.5,19.5,,4,True
+R10508,2025-03-07,13,Downtown,Dine-in,Main,Beef Burger,1,8.0,8.0,,4,True
+R10509,2025-03-07,17,University,Takeaway,Main,Chicken Shawarma,2,6.5,13.0,,4,True
+R10510,2025-03-07,19,Mall,Dine-in,Main,Grilled Chicken Plate,2,11.0,22.0,,,False
+R10511,2025-03-07,21,Downtown,Takeaway,Sides,Fries,1,2.5,2.5,,4,True
+R10512,2025-03-08,12,Mall,Delivery,Main,Grilled Chicken Plate,2,11.0,22.0,21,3,True
+R10513,2025-03-08,13,University,Takeaway,Main,Chicken Shawarma,2,6.5,13.0,,5,True
+R10514,2025-03-08,13,Downtown,Delivery,Main,Grilled Chicken Plate,3,11.0,33.0,36,4,True
+R10515,2025-03-08,13,University,Takeaway,Drinks,Coffee,2,2.0,4.0,,5,True
+R10516,2025-03-08,14,Downtown,Dine-in,Main,Beef Burger,3,8.0,24.0,,4,True
+R10517,2025-03-08,14,Mall,Dine-in,Drinks,Coffee,2,2.0,4.0,,4,True
+R10518,2025-03-08,17,University,Dine-in,Dessert,Kunafa,1,4.5,4.5,,5,True
+R10519,2025-03-08,18,Mall,Dine-in,Sides,Fries,2,2.5,5.0,,5,True
+R10520,2025-03-08,18,Mall,Takeaway,Main,Mixed Grill,4,16.0,64.0,,5,True
+R10521,2025-03-08,19,Mall,Delivery,Main,Falafel Wrap,7,4.5,31.5,47,4,True
+R10522,2025-03-08,19,University,Takeaway,Sides,Fattoush,1,4.0,4.0,,4,True
+R10523,2025-03-08,19,Mall,Takeaway,Main,Mixed Grill,1,16.0,16.0,,,False
+R10524,2025-03-08,20,University,Delivery,Dessert,Ice Cream,2,3.0,6.0,44,,False
+R10525,2025-03-08,20,University,Takeaway,Drinks,Soft Drink,1,1.5,1.5,,4,True
+R10526,2025-03-08,21,Downtown,Takeaway,Drinks,Coffee,4,2.0,8.0,,5,True
+R10527,2025-03-08,21,Downtown,Dine-in,Main,Falafel Wrap,2,4.5,9.0,,5,True
+R10528,2025-03-08,23,Mall,Dine-in,Drinks,Soft Drink,5,1.5,7.5,,5,True
+R10529,2025-03-09,14,University,Takeaway,Drinks,Coffee,2,2.0,4.0,,,False
+R10530,2025-03-09,19,Downtown,Delivery,Main,Falafel Wrap,2,4.5,9.0,55,2,True
+R10531,2025-03-09,19,Mall,Delivery,Dessert,Ice Cream,5,3.0,15.0,33,4,True
+R10532,2025-03-09,20,Mall,Dine-in,Main,Chicken Shawarma,1,6.5,6.5,,4,True
+R10533,2025-03-09,20,Downtown,Takeaway,Dessert,Kunafa,2,4.5,9.0,,4,True
+R10534,2025-03-09,21,Mall,Takeaway,Drinks,Coffee,1,2.0,2.0,,4,True
+R10535,2025-03-09,22,Downtown,Dine-in,Sides,Hummus,2,3.5,7.0,,4,True
+R10536,2025-03-09,23,Mall,Delivery,Sides,Hummus,2,3.5,7.0,32,4,True
+R10537,2025-03-10,14,Downtown,Dine-in,Main,Mixed Grill,1,16.0,16.0,,3,True
+R10538,2025-03-10,15,Downtown,Dine-in,Main,Grilled Chicken Plate,1,11.0,11.0,,5,True
+R10539,2025-03-10,19,Mall,Takeaway,Main,Mixed Grill,1,16.0,16.0,,3,True
+R10540,2025-03-10,20,University,Takeaway,Sides,Fattoush,1,4.0,4.0,,5,True
+R10541,2025-03-10,21,Downtown,Delivery,Main,Mixed Grill,3,16.0,48.0,47,3,True
+R10542,2025-03-10,21,Mall,Delivery,Sides,Fries,3,2.5,7.5,42,3,True
+R10543,2025-03-10,22,Mall,Delivery,Dessert,Kunafa,3,4.5,13.5,30,4,True
+R10544,2025-03-11,11,Mall,Dine-in,Sides,Fries,4,2.5,10.0,,4,True
+R10545,2025-03-11,13,University,Dine-in,Main,Grilled Chicken Plate,1,11.0,11.0,,,False
+R10546,2025-03-11,17,Downtown,Dine-in,Drinks,Coffee,1,2.0,2.0,,4,True
+R10547,2025-03-11,17,Mall,Dine-in,Sides,Fries,1,2.5,2.5,,4,True
+R10548,2025-03-11,19,University,Dine-in,Sides,Fattoush,2,4.0,8.0,,4,True
+R10549,2025-03-11,19,Downtown,Dine-in,Sides,Fattoush,5,4.0,20.0,,4,True
+R10550,2025-03-11,20,Mall,Dine-in,Dessert,Kunafa,5,4.5,22.5,,3,True
+R10551,2025-03-11,21,Downtown,Delivery,Drinks,Coffee,4,2.0,8.0,50,3,True
+R10552,2025-03-11,22,University,Delivery,Main,Beef Burger,1,8.0,8.0,32,4,True
+R10553,2025-03-12,10,Downtown,Dine-in,Main,Grilled Chicken Plate,2,11.0,22.0,,5,True
+R10554,2025-03-12,13,Downtown,Dine-in,Main,Beef Burger,1,8.0,8.0,,5,True
+R10555,2025-03-12,14,University,Takeaway,Main,Grilled Chicken Plate,2,11.0,22.0,,4,True
+R10556,2025-03-12,19,University,Delivery,Dessert,Kunafa,2,4.5,9.0,41,,False
+R10557,2025-03-12,21,University,Takeaway,Main,Mixed Grill,1,16.0,16.0,,4,True
+R10558,2025-03-12,22,Mall,Delivery,Main,Beef Burger,2,8.0,16.0,49,3,True
+R10559,2025-03-13,12,Downtown,Takeaway,Main,Chicken Shawarma,2,6.5,13.0,,5,True
+R10560,2025-03-13,13,University,Delivery,Sides,Fattoush,2,4.0,8.0,65,1,True
+R10561,2025-03-13,14,University,Delivery,Main,Beef Burger,2,8.0,16.0,29,3,True
+R10562,2025-03-13,18,Mall,Dine-in,Dessert,Ice Cream,2,3.0,6.0,,4,True
+R10563,2025-03-13,19,Downtown,Takeaway,Main,Beef Burger,2,8.0,16.0,,4,True
+R10564,2025-03-13,19,Mall,Takeaway,Main,Falafel Wrap,5,4.5,22.5,,4,True
+R10565,2025-03-13,21,Mall,Dine-in,Main,Falafel Wrap,1,4.5,4.5,,4,True
+R10566,2025-03-13,22,Mall,Takeaway,Main,Mixed Grill,5,16.0,80.0,,5,True
+R10567,2025-03-13,23,Downtown,Delivery,Drinks,Coffee,2,2.0,4.0,45,4,True
+R10568,2025-03-14,12,Mall,Dine-in,Sides,Hummus,3,3.5,10.5,,3,True
+R10569,2025-03-14,13,University,Takeaway,Sides,Fries,1,2.5,2.5,,,False
+R10570,2025-03-14,13,Downtown,Delivery,Drinks,Soft Drink,2,1.5,3.0,36,3,True
+R10571,2025-03-14,13,Downtown,Delivery,Sides,Fries,4,2.5,10.0,33,4,True
+R10572,2025-03-14,16,Downtown,Takeaway,Dessert,Ice Cream,1,3.0,3.0,,4,True
+R10573,2025-03-14,18,Downtown,Dine-in,Main,Chicken Shawarma,2,6.5,13.0,,,False
+R10574,2025-03-14,18,Mall,Dine-in,Main,Falafel Wrap,2,4.5,9.0,,5,True
+R10575,2025-03-14,19,Mall,Takeaway,Sides,Fries,2,2.5,5.0,,4,True
+R10576,2025-03-14,21,University,Takeaway,Main,Beef Burger,2,8.0,16.0,,4,True
+R10577,2025-03-14,22,Mall,Takeaway,Main,Falafel Wrap,5,4.5,22.5,,5,True
+R10578,2025-03-15,11,Downtown,Dine-in,Main,Falafel Wrap,1,4.5,4.5,,4,True
+R10579,2025-03-15,11,University,Takeaway,Dessert,Kunafa,2,4.5,9.0,,3,True
+R10580,2025-03-15,12,Downtown,Delivery,Main,Beef Burger,2,8.0,16.0,47,4,True
+R10581,2025-03-15,13,Mall,Takeaway,Main,Grilled Chicken Plate,2,11.0,22.0,,3,True
+R10582,2025-03-15,13,University,Takeaway,Main,Chicken Shawarma,1,6.5,6.5,,4,True
+R10583,2025-03-15,15,Mall,Takeaway,Sides,Hummus,1,3.5,3.5,,3,True
+R10584,2025-03-15,19,University,Delivery,Main,Mixed Grill,1,16.0,16.0,41,4,True
+R10585,2025-03-15,19,Downtown,Takeaway,Main,Beef Burger,1,8.0,8.0,,,False
+R10586,2025-03-15,19,University,Dine-in,Main,Mixed Grill,1,16.0,16.0,,5,True
+R10587,2025-03-15,20,University,Takeaway,Main,Chicken Shawarma,2,6.5,13.0,,4,True
+R10588,2025-03-15,21,Mall,Dine-in,Main,Chicken Shawarma,3,6.5,19.5,,,False
+R10589,2025-03-16,13,Mall,Dine-in,Main,Beef Burger,2,8.0,16.0,,4,True
+R10590,2025-03-16,13,Downtown,Dine-in,Sides,Fries,1,2.5,2.5,,4,True
+R10591,2025-03-16,14,Mall,Dine-in,Drinks,Fresh Juice,3,3.0,9.0,,,False
+R10592,2025-03-16,15,University,Takeaway,Dessert,Kunafa,1,4.5,4.5,,5,True
+R10593,2025-03-16,20,University,Delivery,Main,Beef Burger,2,8.0,16.0,36,4,True
+R10594,2025-03-17,11,University,Delivery,Main,Grilled Chicken Plate,1,11.0,11.0,41,,False
+R10595,2025-03-17,12,Downtown,Dine-in,Main,Grilled Chicken Plate,2,11.0,22.0,,5,True
+R10596,2025-03-17,13,University,Takeaway,Main,Chicken Shawarma,1,6.5,6.5,,3,True
+R10597,2025-03-17,13,Downtown,Delivery,Sides,Hummus,2,3.5,7.0,21,4,True
+R10598,2025-03-17,13,Downtown,Delivery,Main,Grilled Chicken Plate,1,11.0,11.0,31,4,True
+R10599,2025-03-17,13,University,Delivery,Main,Falafel Wrap,2,4.5,9.0,46,3,True
+R10600,2025-03-17,14,Mall,Takeaway,Sides,Hummus,3,3.5,10.5,,4,True
+R10601,2025-03-17,15,University,Delivery,Drinks,Coffee,2,2.0,4.0,27,,False
+R10602,2025-03-17,19,Downtown,Dine-in,Sides,Fries,3,2.5,7.5,,4,True
+R10603,2025-03-17,20,Mall,Dine-in,Main,Beef Burger,1,8.0,8.0,,5,True
+R10604,2025-03-17,21,Mall,Dine-in,Drinks,Coffee,3,2.0,6.0,,3,True
+R10605,2025-03-17,23,University,Dine-in,Main,Mixed Grill,1,16.0,16.0,,4,True
+R10606,2025-03-18,12,Mall,Dine-in,Main,Chicken Shawarma,1,6.5,6.5,,5,True
+R10607,2025-03-18,23,Mall,Delivery,Main,Falafel Wrap,6,4.5,27.0,33,3,True
+R10608,2025-03-19,13,Mall,Dine-in,Drinks,Fresh Juice,2,3.0,6.0,,4,True
+R10609,2025-03-19,17,Mall,Dine-in,Main,Grilled Chicken Plate,1,11.0,11.0,,5,True
+R10610,2025-03-19,18,Downtown,Delivery,Main,Chicken Shawarma,6,6.5,39.0,55,2,True
+R10611,2025-03-19,18,Mall,Delivery,Main,Grilled Chicken Plate,1,11.0,11.0,35,3,True
+R10612,2025-03-19,18,Downtown,Delivery,Drinks,Soft Drink,1,1.5,1.5,23,4,True
+R10613,2025-03-19,21,Mall,Dine-in,Sides,Hummus,2,3.5,7.0,,4,True
+R10614,2025-03-20,11,University,Takeaway,Main,Chicken Shawarma,1,6.5,6.5,,4,True
+R10615,2025-03-20,12,Mall,Takeaway,Main,Mixed Grill,3,16.0,48.0,,4,True
+R10616,2025-03-20,13,Downtown,Dine-in,Sides,Fries,1,2.5,2.5,,5,True
+R10617,2025-03-20,13,Downtown,Dine-in,Dessert,Kunafa,1,4.5,4.5,,4,True
+R10618,2025-03-20,18,Downtown,Dine-in,Drinks,Soft Drink,1,1.5,1.5,,,False
+R10619,2025-03-20,18,University,Dine-in,Dessert,Kunafa,3,4.5,13.5,,5,True
+R10620,2025-03-20,18,Mall,Takeaway,Main,Chicken Shawarma,3,6.5,19.5,,5,True
+R10621,2025-03-20,19,Downtown,Dine-in,Drinks,Coffee,2,2.0,4.0,,5,True
+R10622,2025-03-20,20,Mall,Dine-in,Dessert,Ice Cream,2,3.0,6.0,,4,True
+R10623,2025-03-20,21,University,Takeaway,Main,Mixed Grill,1,16.0,16.0,,4,True
+R10624,2025-03-21,17,Mall,Delivery,Sides,Fattoush,3,4.0,12.0,27,5,True
+R10625,2025-03-21,20,Mall,Dine-in,Sides,Hummus,5,3.5,17.5,,4,True
+R10626,2025-03-21,21,University,Takeaway,Main,Mixed Grill,2,16.0,32.0,,5,True
+R10627,2025-03-21,21,Mall,Dine-in,Main,Beef Burger,2,8.0,16.0,,5,True
+R10628,2025-03-21,21,Downtown,Dine-in,Sides,Fries,3,2.5,7.5,,5,True
+R10629,2025-03-21,21,University,Takeaway,Sides,Fries,3,2.5,7.5,,4,True
+R10630,2025-03-21,21,Mall,Takeaway,Main,Mixed Grill,1,16.0,16.0,,4,True
+R10631,2025-03-21,22,Mall,Takeaway,Main,Grilled Chicken Plate,2,11.0,22.0,,4,True
+R10632,2025-03-22,14,Mall,Takeaway,Drinks,Soft Drink,1,1.5,1.5,,3,True
+R10633,2025-03-22,14,Mall,Dine-in,Sides,Fries,4,2.5,10.0,,,False
+R10634,2025-03-22,14,Downtown,Dine-in,Sides,Hummus,2,3.5,7.0,,4,True
+R10635,2025-03-22,19,University,Takeaway,Drinks,Soft Drink,2,1.5,3.0,,3,True
+R10636,2025-03-22,20,Downtown,Delivery,Drinks,Fresh Juice,2,3.0,6.0,35,4,True
+R10637,2025-03-22,20,University,Delivery,Dessert,Ice Cream,2,3.0,6.0,59,3,True
+R10638,2025-03-22,20,Downtown,Dine-in,Drinks,Coffee,1,2.0,2.0,,4,True
+R10639,2025-03-22,21,University,Takeaway,Main,Grilled Chicken Plate,2,11.0,22.0,,5,True
+R10640,2025-03-22,21,Mall,Delivery,Main,Falafel Wrap,3,4.5,13.5,13,4,True
+R10641,2025-03-23,12,Mall,Dine-in,Main,Beef Burger,3,8.0,24.0,,5,True
+R10642,2025-03-23,13,University,Takeaway,Sides,Fattoush,1,4.0,4.0,,5,True
+R10643,2025-03-23,19,University,Delivery,Dessert,Ice Cream,2,3.0,6.0,49,,False
+R10644,2025-03-23,19,Mall,Takeaway,Main,Grilled Chicken Plate,2,11.0,22.0,,5,True
+R10645,2025-03-23,19,Mall,Dine-in,Main,Mixed Grill,1,16.0,16.0,,4,True
+R10646,2025-03-23,19,University,Delivery,Drinks,Soft Drink,3,1.5,4.5,65,1,True
+R10647,2025-03-23,21,Mall,Dine-in,Sides,Fattoush,2,4.0,8.0,,5,True
+R10648,2025-03-23,21,University,Takeaway,Sides,Fattoush,1,4.0,4.0,,,False
+R10649,2025-03-23,22,Mall,Takeaway,Drinks,Soft Drink,3,1.5,4.5,,4,True
+R10650,2025-03-24,11,University,Takeaway,Drinks,Fresh Juice,3,3.0,9.0,,,False
+R10651,2025-03-24,14,University,Dine-in,Main,Beef Burger,1,8.0,8.0,,5,True
+R10652,2025-03-24,20,Downtown,Takeaway,Main,Grilled Chicken Plate,1,11.0,11.0,,5,True
+R10653,2025-03-24,21,Mall,Dine-in,Main,Falafel Wrap,2,4.5,9.0,,5,True
+R10654,2025-03-24,22,Mall,Dine-in,Main,Grilled Chicken Plate,4,11.0,44.0,,4,True
+R10655,2025-03-25,12,University,Takeaway,Main,Mixed Grill,3,16.0,48.0,,4,True
+R10656,2025-03-25,12,Mall,Takeaway,Sides,Fattoush,2,4.0,8.0,,5,True
+R10657,2025-03-25,13,Downtown,Delivery,Drinks,Coffee,4,2.0,8.0,29,4,True
+R10658,2025-03-25,13,Mall,Dine-in,Dessert,Kunafa,1,4.5,4.5,,5,True
+R10659,2025-03-25,13,Mall,Dine-in,Main,Falafel Wrap,2,4.5,9.0,,,False
+R10660,2025-03-25,14,Downtown,Takeaway,Main,Chicken Shawarma,2,6.5,13.0,,5,True
+R10661,2025-03-25,19,Downtown,Delivery,Main,Chicken Shawarma,1,6.5,6.5,44,2,True
+R10662,2025-03-25,20,Mall,Dine-in,Drinks,Fresh Juice,1,3.0,3.0,,4,True
+R10663,2025-03-25,20,Downtown,Dine-in,Main,Grilled Chicken Plate,1,11.0,11.0,,4,True
+R10664,2025-03-25,20,University,Delivery,Sides,Fattoush,4,4.0,16.0,59,2,True
+R10665,2025-03-26,12,University,Dine-in,Main,Beef Burger,1,8.0,8.0,,4,True
+R10666,2025-03-26,17,Mall,Takeaway,Main,Beef Burger,1,8.0,8.0,,,False
+R10667,2025-03-26,17,Mall,Dine-in,Main,Chicken Shawarma,2,6.5,13.0,,4,True
+R10668,2025-03-26,18,Downtown,Dine-in,Main,Falafel Wrap,5,4.5,22.5,,4,True
+R10669,2025-03-26,20,Downtown,Takeaway,Sides,Fries,2,2.5,5.0,,4,True
+R10670,2025-03-26,20,Mall,Dine-in,Main,Chicken Shawarma,3,6.5,19.5,,,False
+R10671,2025-03-26,20,University,Dine-in,Sides,Hummus,1,3.5,3.5,,4,True
+R10672,2025-03-27,13,Mall,Delivery,Main,Beef Burger,2,8.0,16.0,42,3,True
+R10673,2025-03-27,13,University,Delivery,Sides,Fattoush,1,4.0,4.0,42,4,True
+R10674,2025-03-27,18,Mall,Takeaway,Drinks,Fresh Juice,5,3.0,15.0,,4,True
+R10675,2025-03-27,23,University,Takeaway,Main,Grilled Chicken Plate,1,11.0,11.0,,4,True
+R10676,2025-03-28,15,Downtown,Dine-in,Main,Grilled Chicken Plate,2,11.0,22.0,,5,True
+R10677,2025-03-28,19,Downtown,Dine-in,Drinks,Soft Drink,6,1.5,9.0,,5,True
+R10678,2025-03-28,19,Downtown,Delivery,Sides,Fries,5,2.5,12.5,50,,False
+R10679,2025-03-28,21,University,Takeaway,Sides,Hummus,2,3.5,7.0,,3,True
+R10680,2025-03-29,12,University,Delivery,Main,Grilled Chicken Plate,2,11.0,22.0,39,2,True
+R10681,2025-03-29,12,University,Takeaway,Drinks,Fresh Juice,3,3.0,9.0,,4,True
+R10682,2025-03-29,14,Mall,Takeaway,Main,Falafel Wrap,1,4.5,4.5,,3,True
+R10683,2025-03-29,15,University,Delivery,Main,Chicken Shawarma,3,6.5,19.5,34,4,True
+R10684,2025-03-29,15,University,Takeaway,Drinks,Fresh Juice,1,3.0,3.0,,4,True
+R10685,2025-03-29,19,Downtown,Dine-in,Drinks,Soft Drink,1,1.5,1.5,,4,True
+R10686,2025-03-29,20,University,Takeaway,Dessert,Kunafa,3,4.5,13.5,,4,True
+R10687,2025-03-29,20,Downtown,Dine-in,Main,Falafel Wrap,2,4.5,9.0,,4,True
+R10688,2025-03-29,21,Downtown,Delivery,Main,Falafel Wrap,7,4.5,31.5,50,3,True
+R10689,2025-03-29,22,University,Takeaway,Sides,Hummus,2,3.5,7.0,,4,True
+R10690,2025-03-30,11,University,Dine-in,Main,Mixed Grill,1,16.0,16.0,,4,True
+R10691,2025-03-30,15,Mall,Takeaway,Drinks,Soft Drink,1,1.5,1.5,,4,True
+R10692,2025-03-30,15,Downtown,Dine-in,Sides,Fries,2,2.5,5.0,,,False
+R10693,2025-03-30,19,Mall,Takeaway,Main,Grilled Chicken Plate,1,11.0,11.0,,3,True
+R10694,2025-03-30,20,Downtown,Dine-in,Sides,Fattoush,1,4.0,4.0,,4,True
+R10695,2025-03-30,21,Mall,Takeaway,Drinks,Soft Drink,6,1.5,9.0,,4,True
+R10696,2025-03-30,22,Downtown,Dine-in,Sides,Fries,3,2.5,7.5,,5,True
+R10697,2025-03-31,13,Mall,Dine-in,Sides,Hummus,2,3.5,7.0,,5,True
+R10698,2025-03-31,13,Mall,Dine-in,Sides,Hummus,2,3.5,7.0,,4,True
+R10699,2025-03-31,14,University,Takeaway,Main,Falafel Wrap,1,4.5,4.5,,3,True
+R10700,2025-03-31,14,Downtown,Delivery,Drinks,Fresh Juice,2,3.0,6.0,30,5,True
+R10701,2025-03-31,16,Mall,Takeaway,Sides,Hummus,3,3.5,10.5,,5,True
+R10702,2025-03-31,19,Downtown,Dine-in,Main,Beef Burger,2,8.0,16.0,,4,True
+R10703,2025-03-31,20,University,Delivery,Drinks,Coffee,1,2.0,2.0,54,2,True
+R10704,2025-03-31,20,Mall,Takeaway,Main,Mixed Grill,5,16.0,80.0,,5,True
+R10705,2025-03-31,20,Mall,Takeaway,Main,Mixed Grill,1,16.0,16.0,,5,True
+R10706,2025-03-31,20,Mall,Dine-in,Dessert,Ice Cream,2,3.0,6.0,,5,True
+R10707,2025-03-31,20,University,Delivery,Main,Beef Burger,1,8.0,8.0,41,4,True
+R10708,2025-03-31,20,Mall,Takeaway,Main,Chicken Shawarma,2,6.5,13.0,,4,True
+R10709,2025-03-31,22,Mall,Takeaway,Main,Mixed Grill,1,16.0,16.0,,5,True
+R10710,2025-03-31,22,Mall,Dine-in,Sides,Hummus,1,3.5,3.5,,5,True
+R10711,2025-04-01,12,University,Takeaway,Main,Beef Burger,1,8.0,8.0,,5,True
+R10712,2025-04-01,14,Downtown,Dine-in,Drinks,Coffee,1,2.0,2.0,,3,True
+R10713,2025-04-01,17,Downtown,Dine-in,Sides,Fries,2,2.5,5.0,,,False
+R10714,2025-04-02,10,Mall,Dine-in,Main,Beef Burger,2,8.0,16.0,,4,True
+R10715,2025-04-02,12,University,Delivery,Main,Beef Burger,2,8.0,16.0,43,3,True
+R10716,2025-04-02,13,Downtown,Delivery,Main,Beef Burger,2,8.0,16.0,44,3,True
+R10717,2025-04-02,13,Mall,Delivery,Main,Grilled Chicken Plate,3,11.0,33.0,24,4,True
+R10718,2025-04-02,14,University,Delivery,Main,Beef Burger,3,8.0,24.0,33,3,True
+R10719,2025-04-02,18,Downtown,Takeaway,Main,Beef Burger,1,8.0,8.0,,,False
+R10720,2025-04-02,21,Mall,Dine-in,Main,Chicken Shawarma,1,6.5,6.5,,4,True
+R10721,2025-04-02,22,Mall,Delivery,Drinks,Fresh Juice,5,3.0,15.0,41,3,True
+R10722,2025-04-03,13,Mall,Dine-in,Sides,Fries,4,2.5,10.0,,,False
+R10723,2025-04-03,14,Downtown,Takeaway,Sides,Fattoush,2,4.0,8.0,,4,True
+R10724,2025-04-03,19,Mall,Takeaway,Dessert,Kunafa,2,4.5,9.0,,4,True
+R10725,2025-04-03,19,Downtown,Takeaway,Main,Mixed Grill,1,16.0,16.0,,5,True
+R10726,2025-04-03,21,University,Delivery,Drinks,Coffee,2,2.0,4.0,45,3,True
+R10727,2025-04-03,23,University,Takeaway,Sides,Fries,1,2.5,2.5,,5,True
+R10728,2025-04-04,11,University,Dine-in,Main,Mixed Grill,1,16.0,16.0,,5,True
+R10729,2025-04-04,11,Mall,Takeaway,Main,Grilled Chicken Plate,3,11.0,33.0,,4,True
+R10730,2025-04-04,13,Mall,Dine-in,Main,Beef Burger,3,8.0,24.0,,4,True
+R10731,2025-04-04,13,Mall,Dine-in,Sides,Hummus,1,3.5,3.5,,4,True
+R10732,2025-04-04,13,Mall,Dine-in,Dessert,Kunafa,1,4.5,4.5,,4,True
+R10733,2025-04-04,14,Mall,Dine-in,Dessert,Ice Cream,2,3.0,6.0,,5,True
+R10734,2025-04-04,14,Mall,Dine-in,Drinks,Fresh Juice,1,3.0,3.0,,4,True
+R10735,2025-04-04,16,Mall,Takeaway,Main,Beef Burger,1,8.0,8.0,,4,True
+R10736,2025-04-04,16,Downtown,Takeaway,Drinks,Soft Drink,4,1.5,6.0,,5,True
+R10737,2025-04-04,17,University,Dine-in,Main,Falafel Wrap,2,4.5,9.0,,5,True
+R10738,2025-04-04,17,Mall,Dine-in,Main,Mixed Grill,2,16.0,32.0,,4,True
+R10739,2025-04-04,19,Downtown,Dine-in,Sides,Fries,2,2.5,5.0,,5,True
+R10740,2025-04-04,23,University,Delivery,Main,Grilled Chicken Plate,1,11.0,11.0,39,3,True
+R10741,2025-04-05,10,Downtown,Delivery,Main,Chicken Shawarma,2,6.5,13.0,52,3,True
+R10742,2025-04-05,12,Mall,Dine-in,Main,Chicken Shawarma,1,6.5,6.5,,4,True
+R10743,2025-04-05,12,University,Takeaway,Main,Mixed Grill,1,16.0,16.0,,4,True
+R10744,2025-04-05,13,Mall,Dine-in,Drinks,Coffee,1,2.0,2.0,,4,True
+R10745,2025-04-05,13,University,Delivery,Sides,Fattoush,3,4.0,12.0,33,,False
+R10746,2025-04-05,14,Downtown,Takeaway,Sides,Fries,3,2.5,7.5,,4,True
+R10747,2025-04-05,14,Mall,Takeaway,Main,Beef Burger,3,8.0,24.0,,4,True
+R10748,2025-04-05,16,University,Delivery,Main,Falafel Wrap,2,4.5,9.0,30,4,True
+R10749,2025-04-05,18,Mall,Dine-in,Drinks,Soft Drink,2,1.5,3.0,,5,True
+R10750,2025-04-05,19,Mall,Dine-in,Sides,Fries,4,2.5,10.0,,5,True
+R10751,2025-04-05,21,Mall,Dine-in,Main,Falafel Wrap,2,4.5,9.0,,,False
+R10752,2025-04-05,23,Downtown,Takeaway,Sides,Fattoush,1,4.0,4.0,,4,True
+R10753,2025-04-06,12,University,Takeaway,Main,Grilled Chicken Plate,1,11.0,11.0,,4,True
+R10754,2025-04-06,13,Downtown,Takeaway,Main,Mixed Grill,3,16.0,48.0,,5,True
+R10755,2025-04-06,14,Mall,Dine-in,Main,Chicken Shawarma,3,6.5,19.5,,5,True
+R10756,2025-04-06,15,Mall,Dine-in,Drinks,Coffee,2,2.0,4.0,,5,True
+R10757,2025-04-06,20,Mall,Dine-in,Sides,Fries,2,2.5,5.0,,4,True
+R10758,2025-04-07,12,Downtown,Takeaway,Dessert,Ice Cream,1,3.0,3.0,,4,True
+R10759,2025-04-07,15,Mall,Dine-in,Main,Beef Burger,2,8.0,16.0,,5,True
+R10760,2025-04-07,17,Mall,Delivery,Main,Beef Burger,1,8.0,8.0,32,3,True
+R10761,2025-04-07,18,Mall,Dine-in,Drinks,Fresh Juice,3,3.0,9.0,,4,True
+R10762,2025-04-07,18,Downtown,Takeaway,Sides,Fries,1,2.5,2.5,,4,True
+R10763,2025-04-07,19,Downtown,Dine-in,Drinks,Soft Drink,3,1.5,4.5,,,False
+R10764,2025-04-07,22,Downtown,Dine-in,Sides,Fries,2,2.5,5.0,,5,True
+R10765,2025-04-08,14,University,Takeaway,Sides,Fries,1,2.5,2.5,,4,True
+R10766,2025-04-08,15,Downtown,Delivery,Sides,Hummus,1,3.5,3.5,33,4,True
+R10767,2025-04-08,15,Downtown,Dine-in,Main,Chicken Shawarma,1,6.5,6.5,,4,True
+R10768,2025-04-08,17,University,Delivery,Main,Grilled Chicken Plate,2,11.0,22.0,41,3,True
+R10769,2025-04-08,20,Mall,Dine-in,Sides,Hummus,1,3.5,3.5,,5,True
+R10770,2025-04-08,20,University,Delivery,Drinks,Fresh Juice,1,3.0,3.0,43,4,True
+R10771,2025-04-09,17,University,Dine-in,Main,Grilled Chicken Plate,1,11.0,11.0,,3,True
+R10772,2025-04-09,18,Mall,Takeaway,Dessert,Kunafa,3,4.5,13.5,,5,True
+R10773,2025-04-09,18,University,Dine-in,Sides,Fries,2,2.5,5.0,,,False
+R10774,2025-04-09,18,Mall,Dine-in,Dessert,Kunafa,1,4.5,4.5,,5,True
+R10775,2025-04-09,22,University,Takeaway,Sides,Fattoush,2,4.0,8.0,,,False
+R10776,2025-04-10,13,Downtown,Dine-in,Drinks,Fresh Juice,1,3.0,3.0,,4,True
+R10777,2025-04-10,14,Mall,Takeaway,Main,Falafel Wrap,1,4.5,4.5,,4,True
+R10778,2025-04-10,16,Downtown,Delivery,Main,Grilled Chicken Plate,3,11.0,33.0,33,5,True
+R10779,2025-04-10,19,University,Takeaway,Main,Beef Burger,1,8.0,8.0,,4,True
+R10780,2025-04-10,19,University,Takeaway,Main,Chicken Shawarma,1,6.5,6.5,,4,True
+R10781,2025-04-10,20,Mall,Dine-in,Main,Falafel Wrap,1,4.5,4.5,,5,True
+R10782,2025-04-10,20,Mall,Takeaway,Main,Beef Burger,2,8.0,16.0,,4,True
+R10783,2025-04-10,22,Mall,Dine-in,Drinks,Soft Drink,1,1.5,1.5,,4,True
+R10784,2025-04-11,14,Mall,Dine-in,Main,Grilled Chicken Plate,1,11.0,11.0,,4,True
+R10785,2025-04-11,15,Downtown,Dine-in,Drinks,Fresh Juice,6,3.0,18.0,,4,True
+R10786,2025-04-11,17,University,Dine-in,Main,Falafel Wrap,1,4.5,4.5,,4,True
+R10787,2025-04-11,17,Downtown,Dine-in,Main,Grilled Chicken Plate,1,11.0,11.0,,4,True
+R10788,2025-04-11,19,Mall,Delivery,Main,Mixed Grill,2,16.0,32.0,32,4,True
+R10789,2025-04-11,20,University,Delivery,Main,Mixed Grill,3,16.0,48.0,57,1,True
+R10790,2025-04-11,20,Downtown,Delivery,Main,Falafel Wrap,1,4.5,4.5,29,5,True
+R10791,2025-04-11,21,University,Delivery,Main,Grilled Chicken Plate,1,11.0,11.0,48,3,True
+R10792,2025-04-11,22,Mall,Dine-in,Main,Grilled Chicken Plate,2,11.0,22.0,,4,True
+R10793,2025-04-12,11,Downtown,Delivery,Drinks,Fresh Juice,2,3.0,6.0,52,2,True
+R10794,2025-04-12,12,University,Dine-in,Drinks,Coffee,2,2.0,4.0,,5,True
+R10795,2025-04-12,13,University,Delivery,Sides,Hummus,2,3.5,7.0,46,3,True
+R10796,2025-04-12,14,Downtown,Dine-in,Main,Grilled Chicken Plate,1,11.0,11.0,,5,True
+R10797,2025-04-12,15,University,Dine-in,Drinks,Fresh Juice,2,3.0,6.0,,4,True
+R10798,2025-04-12,17,University,Takeaway,Main,Beef Burger,1,8.0,8.0,,4,True
+R10799,2025-04-12,18,Downtown,Dine-in,Main,Beef Burger,4,8.0,32.0,,5,True
+R10800,2025-04-12,18,Mall,Dine-in,Main,Grilled Chicken Plate,1,11.0,11.0,,3,True
+R10801,2025-04-12,18,University,Takeaway,Dessert,Ice Cream,1,3.0,3.0,,,False
+R10802,2025-04-12,19,Mall,Dine-in,Main,Beef Burger,3,8.0,24.0,,4,True
+R10803,2025-04-12,20,Downtown,Dine-in,Main,Chicken Shawarma,2,6.5,13.0,,4,True
+R10804,2025-04-12,21,Downtown,Takeaway,Main,Chicken Shawarma,3,6.5,19.5,,4,True
+R10805,2025-04-12,22,Mall,Takeaway,Dessert,Ice Cream,2,3.0,6.0,,4,True
+R10806,2025-04-12,22,Downtown,Dine-in,Main,Falafel Wrap,2,4.5,9.0,,4,True
+R10807,2025-04-13,11,Mall,Dine-in,Drinks,Coffee,3,2.0,6.0,,5,True
+R10808,2025-04-13,16,Downtown,Dine-in,Sides,Fattoush,2,4.0,8.0,,4,True
+R10809,2025-04-13,20,Downtown,Dine-in,Sides,Fattoush,2,4.0,8.0,,5,True
+R10810,2025-04-13,20,Downtown,Delivery,Main,Grilled Chicken Plate,5,11.0,55.0,48,,False
+R10811,2025-04-13,20,Mall,Dine-in,Main,Beef Burger,4,8.0,32.0,,5,True
+R10812,2025-04-13,21,Mall,Takeaway,Main,Falafel Wrap,2,4.5,9.0,,3,True
+R10813,2025-04-14,13,Downtown,Delivery,Dessert,Ice Cream,2,3.0,6.0,37,4,True
+R10814,2025-04-14,17,University,Takeaway,Main,Beef Burger,2,8.0,16.0,,5,True
+R10815,2025-04-14,20,Downtown,Delivery,Dessert,Kunafa,1,4.5,4.5,24,4,True
+R10816,2025-04-14,20,University,Delivery,Sides,Fries,2,2.5,5.0,51,3,True
+R10817,2025-04-14,20,Downtown,Takeaway,Dessert,Ice Cream,1,3.0,3.0,,4,True
+R10818,2025-04-14,23,Mall,Dine-in,Drinks,Fresh Juice,3,3.0,9.0,,5,True
+R10819,2025-04-15,13,Downtown,Dine-in,Drinks,Coffee,4,2.0,8.0,,4,True
+R10820,2025-04-15,13,University,Delivery,Drinks,Soft Drink,3,1.5,4.5,31,5,True
+R10821,2025-04-15,13,Downtown,Delivery,Sides,Fries,1,2.5,2.5,26,4,True
+R10822,2025-04-15,15,Mall,Dine-in,Main,Beef Burger,4,8.0,32.0,,5,True
+R10823,2025-04-15,18,Downtown,Delivery,Drinks,Coffee,1,2.0,2.0,24,3,True
+R10824,2025-04-15,20,Mall,Delivery,Main,Grilled Chicken Plate,1,11.0,11.0,46,4,True
+R10825,2025-04-15,20,Mall,Dine-in,Drinks,Fresh Juice,1,3.0,3.0,,5,True
+R10826,2025-04-15,21,University,Dine-in,Drinks,Coffee,1,2.0,2.0,,5,True
+R10827,2025-04-15,22,Downtown,Delivery,Main,Chicken Shawarma,2,6.5,13.0,14,4,True
+R10828,2025-04-16,17,Mall,Dine-in,Sides,Hummus,2,3.5,7.0,,4,True
+R10829,2025-04-16,19,University,Takeaway,Main,Chicken Shawarma,1,6.5,6.5,,4,True
+R10830,2025-04-16,20,Mall,Dine-in,Dessert,Kunafa,1,4.5,4.5,,4,True
+R10831,2025-04-16,21,Mall,Dine-in,Drinks,Fresh Juice,1,3.0,3.0,,5,True
+R10832,2025-04-16,23,Mall,Delivery,Drinks,Coffee,1,2.0,2.0,30,4,True
+R10833,2025-04-17,12,Downtown,Delivery,Dessert,Kunafa,2,4.5,9.0,43,3,True
+R10834,2025-04-17,13,Downtown,Delivery,Drinks,Fresh Juice,4,3.0,12.0,25,5,True
+R10835,2025-04-17,13,Downtown,Takeaway,Main,Chicken Shawarma,1,6.5,6.5,,5,True
+R10836,2025-04-17,13,University,Dine-in,Main,Falafel Wrap,1,4.5,4.5,,4,True
+R10837,2025-04-17,13,University,Takeaway,Main,Chicken Shawarma,2,6.5,13.0,,5,True
+R10838,2025-04-17,13,Mall,Delivery,Sides,Hummus,3,3.5,10.5,25,4,True
+R10839,2025-04-17,14,Mall,Dine-in,Main,Mixed Grill,1,16.0,16.0,,4,True
+R10840,2025-04-17,15,Mall,Takeaway,Main,Falafel Wrap,2,4.5,9.0,,5,True
+R10841,2025-04-17,19,Mall,Dine-in,Main,Falafel Wrap,1,4.5,4.5,,4,True
+R10842,2025-04-17,19,University,Takeaway,Dessert,Kunafa,2,4.5,9.0,,4,True
+R10843,2025-04-17,20,University,Delivery,Main,Falafel Wrap,2,4.5,9.0,40,3,True
+R10844,2025-04-17,20,Mall,Takeaway,Main,Beef Burger,2,8.0,16.0,,,False
+R10845,2025-04-17,21,University,Delivery,Main,Beef Burger,2,8.0,16.0,42,4,True
+R10846,2025-04-17,23,Downtown,Dine-in,Main,Chicken Shawarma,1,6.5,6.5,,5,True
+R10847,2025-04-18,13,Mall,Dine-in,Main,Grilled Chicken Plate,2,11.0,22.0,,5,True
+R10848,2025-04-18,13,Downtown,Dine-in,Drinks,Soft Drink,5,1.5,7.5,,,False
+R10849,2025-04-18,17,Downtown,Dine-in,Main,Mixed Grill,4,16.0,64.0,,5,True
+R10850,2025-04-18,19,Mall,Takeaway,Drinks,Soft Drink,1,1.5,1.5,,4,True
+R10851,2025-04-18,19,University,Takeaway,Drinks,Fresh Juice,1,3.0,3.0,,4,True
+R10852,2025-04-18,19,Mall,Dine-in,Main,Falafel Wrap,2,4.5,9.0,,5,True
+R10853,2025-04-18,19,Downtown,Delivery,Drinks,Soft Drink,4,1.5,6.0,49,,False
+R10854,2025-04-18,19,University,Delivery,Sides,Hummus,3,3.5,10.5,34,4,True
+R10855,2025-04-18,20,University,Takeaway,Sides,Hummus,1,3.5,3.5,,5,True
+R10856,2025-04-18,20,Mall,Dine-in,Main,Chicken Shawarma,1,6.5,6.5,,5,True
+R10857,2025-04-18,22,Mall,Dine-in,Main,Grilled Chicken Plate,1,11.0,11.0,,4,True
+R10858,2025-04-19,12,University,Takeaway,Main,Chicken Shawarma,1,6.5,6.5,,5,True
+R10859,2025-04-19,12,Mall,Delivery,Main,Beef Burger,1,8.0,8.0,44,3,True
+R10860,2025-04-19,14,University,Delivery,Main,Grilled Chicken Plate,2,11.0,22.0,12,5,True
+R10861,2025-04-19,14,University,Takeaway,Main,Beef Burger,1,8.0,8.0,,3,True
+R10862,2025-04-19,14,Mall,Takeaway,Sides,Fattoush,3,4.0,12.0,,5,True
+R10863,2025-04-19,14,Mall,Dine-in,Main,Chicken Shawarma,2,6.5,13.0,,5,True
+R10864,2025-04-19,14,Downtown,Dine-in,Main,Beef Burger,3,8.0,24.0,,3,True
+R10865,2025-04-19,18,Mall,Takeaway,Sides,Fries,1,2.5,2.5,,4,True
+R10866,2025-04-19,19,University,Takeaway,Main,Falafel Wrap,1,4.5,4.5,,4,True
+R10867,2025-04-19,20,Mall,Delivery,Drinks,Soft Drink,1,1.5,1.5,62,3,True
+R10868,2025-04-19,20,University,Dine-in,Drinks,Coffee,2,2.0,4.0,,5,True
+R10869,2025-04-19,20,Downtown,Delivery,Main,Beef Burger,3,8.0,24.0,70,2,True
+R10870,2025-04-19,21,Downtown,Dine-in,Sides,Hummus,1,3.5,3.5,,4,True
+R10871,2025-04-20,12,Mall,Takeaway,Main,Chicken Shawarma,1,6.5,6.5,,4,True
+R10872,2025-04-20,12,University,Delivery,Main,Chicken Shawarma,1,6.5,6.5,41,3,True
+R10873,2025-04-20,12,University,Dine-in,Main,Grilled Chicken Plate,3,11.0,33.0,,,False
+R10874,2025-04-20,13,Downtown,Takeaway,Main,Grilled Chicken Plate,2,11.0,22.0,,4,True
+R10875,2025-04-20,13,Downtown,Dine-in,Sides,Hummus,3,3.5,10.5,,4,True
+R10876,2025-04-20,13,Mall,Dine-in,Main,Falafel Wrap,2,4.5,9.0,,4,True
+R10877,2025-04-20,14,Mall,Dine-in,Sides,Hummus,2,3.5,7.0,,5,True
+R10878,2025-04-20,14,Mall,Takeaway,Dessert,Kunafa,2,4.5,9.0,,4,True
+R10879,2025-04-20,16,Downtown,Delivery,Sides,Hummus,4,3.5,14.0,41,4,True
+R10880,2025-04-20,17,University,Delivery,Sides,Hummus,1,3.5,3.5,43,2,True
+R10881,2025-04-20,17,University,Takeaway,Sides,Hummus,1,3.5,3.5,,4,True
+R10882,2025-04-20,19,Downtown,Takeaway,Dessert,Ice Cream,1,3.0,3.0,,4,True
+R10883,2025-04-20,22,University,Delivery,Drinks,Fresh Juice,2,3.0,6.0,34,4,True
+R10884,2025-04-21,12,Mall,Takeaway,Main,Chicken Shawarma,1,6.5,6.5,,4,True
+R10885,2025-04-21,14,University,Takeaway,Main,Chicken Shawarma,1,6.5,6.5,,3,True
+R10886,2025-04-21,14,Mall,Takeaway,Main,Falafel Wrap,3,4.5,13.5,,5,True
+R10887,2025-04-21,14,Downtown,Delivery,Main,Falafel Wrap,2,4.5,9.0,22,4,True
+R10888,2025-04-21,18,University,Dine-in,Drinks,Soft Drink,1,1.5,1.5,,5,True
+R10889,2025-04-21,21,Downtown,Takeaway,Sides,Fattoush,2,4.0,8.0,,4,True
+R10890,2025-04-21,21,Mall,Takeaway,Drinks,Soft Drink,1,1.5,1.5,,5,True
+R10891,2025-04-21,22,Downtown,Dine-in,Main,Falafel Wrap,1,4.5,4.5,,5,True
+R10892,2025-04-22,11,Mall,Takeaway,Drinks,Fresh Juice,2,3.0,6.0,,5,True
+R10893,2025-04-22,13,University,Dine-in,Main,Beef Burger,3,8.0,24.0,,4,True
+R10894,2025-04-22,13,Mall,Takeaway,Main,Chicken Shawarma,6,6.5,39.0,,4,True
+R10895,2025-04-22,15,Mall,Takeaway,Main,Chicken Shawarma,2,6.5,13.0,,5,True
+R10896,2025-04-22,20,Mall,Dine-in,Sides,Hummus,1,3.5,3.5,,4,True
+R10897,2025-04-23,12,Mall,Delivery,Main,Beef Burger,1,8.0,8.0,46,2,True
+R10898,2025-04-23,14,Downtown,Takeaway,Dessert,Ice Cream,1,3.0,3.0,,4,True
+R10899,2025-04-23,14,Mall,Delivery,Sides,Fattoush,2,4.0,8.0,33,4,True
+R10900,2025-04-23,18,Mall,Dine-in,Sides,Fattoush,1,4.0,4.0,,4,True
+R10901,2025-04-23,22,Downtown,Dine-in,Main,Chicken Shawarma,3,6.5,19.5,,4,True
+R10902,2025-04-24,13,Mall,Dine-in,Drinks,Soft Drink,3,1.5,4.5,,4,True
+R10903,2025-04-24,19,Mall,Dine-in,Main,Grilled Chicken Plate,1,11.0,11.0,,4,True
+R10904,2025-04-24,20,Mall,Takeaway,Drinks,Soft Drink,2,1.5,3.0,,4,True
+R10905,2025-04-24,22,Mall,Dine-in,Main,Falafel Wrap,1,4.5,4.5,,,False
+R10906,2025-04-24,22,University,Takeaway,Main,Beef Burger,1,8.0,8.0,,5,True
+R10907,2025-04-25,11,University,Takeaway,Dessert,Ice Cream,2,3.0,6.0,,4,True
+R10908,2025-04-25,12,Mall,Takeaway,Drinks,Fresh Juice,1,3.0,3.0,,4,True
+R10909,2025-04-25,12,Downtown,Delivery,Main,Grilled Chicken Plate,4,11.0,44.0,49,3,True
+R10910,2025-04-25,14,Downtown,Dine-in,Main,Mixed Grill,2,16.0,32.0,,,False
+R10911,2025-04-25,18,University,Dine-in,Drinks,Soft Drink,1,1.5,1.5,,4,True
+R10912,2025-04-25,19,Downtown,Takeaway,Main,Falafel Wrap,1,4.5,4.5,,5,True
+R10913,2025-04-25,19,Mall,Dine-in,Main,Mixed Grill,2,16.0,32.0,,3,True
+R10914,2025-04-25,20,Mall,Dine-in,Main,Falafel Wrap,2,4.5,9.0,,4,True
+R10915,2025-04-25,21,Downtown,Dine-in,Dessert,Kunafa,3,4.5,13.5,,4,True
+R10916,2025-04-26,11,University,Dine-in,Main,Falafel Wrap,1,4.5,4.5,,,False
+R10917,2025-04-26,11,University,Takeaway,Drinks,Soft Drink,1,1.5,1.5,,4,True
+R10918,2025-04-26,12,Mall,Dine-in,Drinks,Fresh Juice,1,3.0,3.0,,4,True
+R10919,2025-04-26,13,University,Delivery,Drinks,Fresh Juice,2,3.0,6.0,39,3,True
+R10920,2025-04-26,13,Mall,Dine-in,Main,Mixed Grill,3,16.0,48.0,,4,True
+R10921,2025-04-26,14,Mall,Dine-in,Sides,Fries,1,2.5,2.5,,5,True
+R10922,2025-04-26,19,Mall,Takeaway,Main,Falafel Wrap,1,4.5,4.5,,4,True
+R10923,2025-04-26,19,Mall,Dine-in,Sides,Fattoush,3,4.0,12.0,,,False
+R10924,2025-04-26,20,University,Dine-in,Main,Grilled Chicken Plate,1,11.0,11.0,,4,True
+R10925,2025-04-26,20,Downtown,Dine-in,Sides,Hummus,2,3.5,7.0,,4,True
+R10926,2025-04-26,20,University,Takeaway,Sides,Fattoush,2,4.0,8.0,,5,True
+R10927,2025-04-26,20,University,Dine-in,Main,Mixed Grill,2,16.0,32.0,,5,True
+R10928,2025-04-26,21,Downtown,Takeaway,Main,Grilled Chicken Plate,2,11.0,22.0,,5,True
+R10929,2025-04-26,21,Mall,Takeaway,Drinks,Soft Drink,1,1.5,1.5,,4,True
+R10930,2025-04-26,22,Mall,Dine-in,Main,Beef Burger,3,8.0,24.0,,5,True
+R10931,2025-04-27,12,Downtown,Takeaway,Main,Chicken Shawarma,1,6.5,6.5,,,False
+R10932,2025-04-27,13,Downtown,Delivery,Drinks,Coffee,2,2.0,4.0,18,4,True
+R10933,2025-04-27,14,University,Takeaway,Sides,Hummus,2,3.5,7.0,,5,True
+R10934,2025-04-27,14,Downtown,Dine-in,Main,Grilled Chicken Plate,1,11.0,11.0,,4,True
+R10935,2025-04-27,15,Mall,Delivery,Dessert,Ice Cream,1,3.0,3.0,49,3,True
+R10936,2025-04-27,19,Downtown,Dine-in,Sides,Hummus,5,3.5,17.5,,4,True
+R10937,2025-04-27,19,University,Delivery,Drinks,Coffee,2,2.0,4.0,39,4,True
+R10938,2025-04-28,11,Mall,Dine-in,Drinks,Fresh Juice,2,3.0,6.0,,4,True
+R10939,2025-04-28,12,Mall,Dine-in,Sides,Hummus,3,3.5,10.5,,5,True
+R10940,2025-04-28,14,Downtown,Dine-in,Main,Mixed Grill,2,16.0,32.0,,5,True
+R10941,2025-04-28,16,University,Takeaway,Main,Falafel Wrap,3,4.5,13.5,,4,True
+R10942,2025-04-28,18,Downtown,Delivery,Sides,Fattoush,2,4.0,8.0,22,4,True
+R10943,2025-04-28,19,Downtown,Takeaway,Main,Mixed Grill,2,16.0,32.0,,,False
+R10944,2025-04-28,21,Mall,Delivery,Main,Mixed Grill,3,16.0,48.0,44,4,True
+R10945,2025-04-29,14,Mall,Dine-in,Dessert,Ice Cream,1,3.0,3.0,,3,True
+R10946,2025-04-29,20,Downtown,Dine-in,Dessert,Kunafa,2,4.5,9.0,,3,True
+R10947,2025-04-29,22,University,Takeaway,Sides,Hummus,2,3.5,7.0,,3,True
+R10948,2025-04-29,23,University,Delivery,Main,Beef Burger,3,8.0,24.0,36,3,True
+R10949,2025-04-30,14,Mall,Delivery,Sides,Hummus,1,3.5,3.5,52,2,True
+R10950,2025-04-30,15,Mall,Dine-in,Drinks,Fresh Juice,3,3.0,9.0,,4,True
+R10951,2025-04-30,15,Downtown,Dine-in,Sides,Fattoush,5,4.0,20.0,,4,True
+R10952,2025-04-30,17,Downtown,Delivery,Drinks,Coffee,2,2.0,4.0,37,4,True
+R10953,2025-04-30,18,Mall,Dine-in,Sides,Hummus,1,3.5,3.5,,4,True
+R10954,2025-04-30,19,Mall,Delivery,Main,Grilled Chicken Plate,2,11.0,22.0,44,3,True
+R10955,2025-04-30,19,Mall,Delivery,Main,Falafel Wrap,1,4.5,4.5,57,2,True
+R10956,2025-04-30,20,Mall,Delivery,Main,Grilled Chicken Plate,5,11.0,55.0,36,3,True
+R10957,2025-04-30,20,Mall,Dine-in,Main,Mixed Grill,1,16.0,16.0,,4,True
+R10958,2025-04-30,21,University,Takeaway,Main,Mixed Grill,2,16.0,32.0,,4,True
+R10959,2025-04-30,22,University,Delivery,Sides,Fattoush,2,4.0,8.0,35,4,True
+R10960,2025-05-01,10,Mall,Dine-in,Dessert,Ice Cream,6,3.0,18.0,,3,True
+R10961,2025-05-01,12,Downtown,Delivery,Main,Chicken Shawarma,2,6.5,13.0,22,,False
+R10962,2025-05-01,13,University,Delivery,Main,Mixed Grill,1,16.0,16.0,30,5,True
+R10963,2025-05-01,13,Downtown,Dine-in,Main,Chicken Shawarma,1,6.5,6.5,,4,True
+R10964,2025-05-01,14,Downtown,Takeaway,Drinks,Soft Drink,2,1.5,3.0,,4,True
+R10965,2025-05-01,14,Mall,Dine-in,Main,Grilled Chicken Plate,4,11.0,44.0,,4,True
+R10966,2025-05-01,14,Mall,Delivery,Main,Mixed Grill,1,16.0,16.0,42,3,True
+R10967,2025-05-01,18,Mall,Dine-in,Dessert,Ice Cream,1,3.0,3.0,,5,True
+R10968,2025-05-01,18,University,Dine-in,Drinks,Fresh Juice,1,3.0,3.0,,5,True
+R10969,2025-05-01,20,University,Takeaway,Drinks,Fresh Juice,1,3.0,3.0,,4,True
+R10970,2025-05-01,20,Mall,Dine-in,Dessert,Kunafa,4,4.5,18.0,,4,True
+R10971,2025-05-01,21,Downtown,Delivery,Dessert,Ice Cream,3,3.0,9.0,48,2,True
+R10972,2025-05-02,13,Mall,Dine-in,Drinks,Soft Drink,3,1.5,4.5,,4,True
+R10973,2025-05-02,13,Mall,Dine-in,Sides,Hummus,1,3.5,3.5,,4,True
+R10974,2025-05-02,15,University,Takeaway,Main,Chicken Shawarma,2,6.5,13.0,,,False
+R10975,2025-05-02,19,Mall,Dine-in,Sides,Fattoush,2,4.0,8.0,,4,True
+R10976,2025-05-02,19,University,Delivery,Main,Grilled Chicken Plate,2,11.0,22.0,67,2,True
+R10977,2025-05-02,22,Mall,Dine-in,Main,Mixed Grill,6,16.0,96.0,,5,True
+R10978,2025-05-02,23,University,Dine-in,Drinks,Fresh Juice,1,3.0,3.0,,4,True
+R10979,2025-05-03,11,University,Takeaway,Drinks,Coffee,3,2.0,6.0,,4,True
+R10980,2025-05-03,11,University,Dine-in,Sides,Fattoush,3,4.0,12.0,,5,True
+R10981,2025-05-03,12,Mall,Dine-in,Main,Beef Burger,1,8.0,8.0,,4,True
+R10982,2025-05-03,13,Mall,Delivery,Main,Chicken Shawarma,3,6.5,19.5,34,,False
+R10983,2025-05-03,16,University,Takeaway,Drinks,Fresh Juice,2,3.0,6.0,,4,True
+R10984,2025-05-03,17,Downtown,Delivery,Main,Mixed Grill,2,16.0,32.0,31,4,True
+R10985,2025-05-03,18,University,Takeaway,Main,Chicken Shawarma,1,6.5,6.5,,,False
+R10986,2025-05-03,20,Mall,Delivery,Dessert,Kunafa,2,4.5,9.0,43,3,True
+R10987,2025-05-03,21,Downtown,Delivery,Main,Grilled Chicken Plate,2,11.0,22.0,39,3,True
+R10988,2025-05-04,12,University,Delivery,Main,Grilled Chicken Plate,1,11.0,11.0,34,4,True
+R10989,2025-05-04,13,Downtown,Takeaway,Main,Beef Burger,2,8.0,16.0,,4,True
+R10990,2025-05-04,13,Mall,Delivery,Main,Mixed Grill,1,16.0,16.0,47,4,True
+R10991,2025-05-04,14,University,Dine-in,Sides,Fattoush,2,4.0,8.0,,5,True
+R10992,2025-05-04,15,University,Takeaway,Sides,Fattoush,1,4.0,4.0,,2,True
+R10993,2025-05-04,15,Mall,Dine-in,Sides,Fries,3,2.5,7.5,,4,True
+R10994,2025-05-04,16,Mall,Dine-in,Main,Beef Burger,2,8.0,16.0,,4,True
+R10995,2025-05-04,20,Downtown,Takeaway,Main,Beef Burger,4,8.0,32.0,,5,True
+R10996,2025-05-04,21,University,Dine-in,Main,Beef Burger,2,8.0,16.0,,4,True
+R10997,2025-05-04,21,University,Delivery,Sides,Fries,2,2.5,5.0,40,4,True
+R10998,2025-05-04,22,Downtown,Delivery,Drinks,Coffee,4,2.0,8.0,37,4,True
+R10999,2025-05-05,12,Mall,Dine-in,Dessert,Kunafa,3,4.5,13.5,,4,True
+R11000,2025-05-05,13,University,Takeaway,Sides,Fries,1,2.5,2.5,,5,True
+R11001,2025-05-05,14,University,Delivery,Sides,Hummus,2,3.5,7.0,39,3,True
+R11002,2025-05-05,18,Downtown,Dine-in,Drinks,Soft Drink,2,1.5,3.0,,5,True
+R11003,2025-05-05,20,University,Dine-in,Sides,Fries,2,2.5,5.0,,5,True
+R11004,2025-05-05,20,Downtown,Dine-in,Main,Beef Burger,1,8.0,8.0,,5,True
+R11005,2025-05-05,21,Mall,Takeaway,Drinks,Coffee,2,2.0,4.0,,4,True
+R11006,2025-05-05,21,University,Dine-in,Sides,Fattoush,2,4.0,8.0,,4,True
+R11007,2025-05-05,22,Mall,Takeaway,Drinks,Soft Drink,1,1.5,1.5,,4,True
+R11008,2025-05-06,16,Downtown,Delivery,Main,Mixed Grill,3,16.0,48.0,49,2,True
+R11009,2025-05-06,19,Mall,Takeaway,Drinks,Coffee,2,2.0,4.0,,3,True
+R11010,2025-05-06,20,Downtown,Takeaway,Main,Beef Burger,4,8.0,32.0,,4,True
+R11011,2025-05-06,20,Mall,Takeaway,Main,Grilled Chicken Plate,1,11.0,11.0,,5,True
+R11012,2025-05-06,22,Downtown,Delivery,Main,Chicken Shawarma,1,6.5,6.5,45,2,True
+R11013,2025-05-06,22,Mall,Delivery,Drinks,Soft Drink,2,1.5,3.0,27,4,True
+R11014,2025-05-07,13,Downtown,Takeaway,Main,Chicken Shawarma,2,6.5,13.0,,4,True
+R11015,2025-05-07,13,University,Takeaway,Main,Grilled Chicken Plate,1,11.0,11.0,,,False
+R11016,2025-05-07,13,Downtown,Takeaway,Main,Grilled Chicken Plate,2,11.0,22.0,,5,True
+R11017,2025-05-07,14,University,Takeaway,Main,Chicken Shawarma,2,6.5,13.0,,5,True
+R11018,2025-05-07,15,Mall,Delivery,Main,Chicken Shawarma,1,6.5,6.5,18,4,True
+R11019,2025-05-07,17,Mall,Dine-in,Main,Mixed Grill,1,16.0,16.0,,5,True
+R11020,2025-05-07,17,Downtown,Delivery,Main,Falafel Wrap,2,4.5,9.0,27,4,True
+R11021,2025-05-07,19,Downtown,Delivery,Main,Beef Burger,3,8.0,24.0,44,,False
+R11022,2025-05-07,20,Mall,Delivery,Sides,Fattoush,2,4.0,8.0,24,4,True
+R11023,2025-05-08,11,University,Takeaway,Drinks,Fresh Juice,1,3.0,3.0,,5,True
+R11024,2025-05-08,13,University,Delivery,Main,Falafel Wrap,2,4.5,9.0,33,,False
+R11025,2025-05-08,13,University,Dine-in,Main,Mixed Grill,1,16.0,16.0,,5,True
+R11026,2025-05-08,13,Downtown,Takeaway,Main,Falafel Wrap,1,4.5,4.5,,4,True
+R11027,2025-05-08,17,Mall,Takeaway,Sides,Fries,2,2.5,5.0,,4,True
+R11028,2025-05-08,20,University,Takeaway,Main,Beef Burger,1,8.0,8.0,,3,True
+R11029,2025-05-09,12,Mall,Dine-in,Main,Grilled Chicken Plate,1,11.0,11.0,,4,True
+R11030,2025-05-09,13,Mall,Dine-in,Drinks,Soft Drink,1,1.5,1.5,,4,True
+R11031,2025-05-09,15,Mall,Dine-in,Drinks,Fresh Juice,1,3.0,3.0,,4,True
+R11032,2025-05-09,16,Mall,Dine-in,Drinks,Fresh Juice,1,3.0,3.0,,5,True
+R11033,2025-05-09,16,Mall,Dine-in,Main,Chicken Shawarma,2,6.5,13.0,,5,True
+R11034,2025-05-09,17,University,Delivery,Main,Falafel Wrap,4,4.5,18.0,35,4,True
+R11035,2025-05-09,19,Downtown,Dine-in,Main,Chicken Shawarma,5,6.5,32.5,,5,True
+R11036,2025-05-09,19,University,Takeaway,Main,Grilled Chicken Plate,3,11.0,33.0,,4,True
+R11037,2025-05-09,20,Mall,Delivery,Main,Chicken Shawarma,5,6.5,32.5,46,3,True
+R11038,2025-05-09,20,University,Takeaway,Sides,Fries,1,2.5,2.5,,4,True
+R11039,2025-05-09,21,Downtown,Dine-in,Drinks,Fresh Juice,2,3.0,6.0,,5,True
+R11040,2025-05-09,21,University,Dine-in,Drinks,Soft Drink,1,1.5,1.5,,5,True
+R11041,2025-05-09,22,Mall,Takeaway,Main,Grilled Chicken Plate,5,11.0,55.0,,4,True
+R11042,2025-05-10,12,University,Dine-in,Main,Mixed Grill,1,16.0,16.0,,,False
+R11043,2025-05-10,12,University,Dine-in,Drinks,Soft Drink,1,1.5,1.5,,4,True
+R11044,2025-05-10,13,University,Dine-in,Main,Beef Burger,1,8.0,8.0,,5,True
+R11045,2025-05-10,14,University,Dine-in,Dessert,Ice Cream,2,3.0,6.0,,4,True
+R11046,2025-05-10,17,Downtown,Dine-in,Sides,Fattoush,2,4.0,8.0,,3,True
+R11047,2025-05-10,17,University,Dine-in,Dessert,Kunafa,2,4.5,9.0,,4,True
+R11048,2025-05-10,19,University,Takeaway,Main,Beef Burger,2,8.0,16.0,,5,True
+R11049,2025-05-10,19,Mall,Takeaway,Main,Mixed Grill,3,16.0,48.0,,3,True
+R11050,2025-05-10,20,Mall,Dine-in,Drinks,Fresh Juice,6,3.0,18.0,,5,True
+R11051,2025-05-10,20,Mall,Takeaway,Main,Mixed Grill,4,16.0,64.0,,5,True
+R11052,2025-05-10,20,Downtown,Takeaway,Drinks,Fresh Juice,1,3.0,3.0,,5,True
+R11053,2025-05-10,20,Mall,Dine-in,Sides,Fries,1,2.5,2.5,,5,True
+R11054,2025-05-10,21,Mall,Takeaway,Main,Mixed Grill,5,16.0,80.0,,3,True
+R11055,2025-05-10,21,Mall,Takeaway,Sides,Fries,1,2.5,2.5,,4,True
+R11056,2025-05-10,21,University,Dine-in,Drinks,Fresh Juice,1,3.0,3.0,,5,True
+R11057,2025-05-11,14,Mall,Dine-in,Sides,Fries,1,2.5,2.5,,5,True
+R11058,2025-05-11,15,University,Takeaway,Drinks,Soft Drink,1,1.5,1.5,,4,True
+R11059,2025-05-11,19,Mall,Dine-in,Main,Mixed Grill,1,16.0,16.0,,4,True
+R11060,2025-05-11,19,Downtown,Dine-in,Sides,Fries,1,2.5,2.5,,5,True
+R11061,2025-05-11,21,University,Takeaway,Drinks,Coffee,3,2.0,6.0,,3,True
+R11062,2025-05-12,12,Mall,Takeaway,Drinks,Fresh Juice,1,3.0,3.0,,5,True
+R11063,2025-05-12,12,Mall,Dine-in,Drinks,Soft Drink,1,1.5,1.5,,5,True
+R11064,2025-05-12,12,Downtown,Delivery,Main,Beef Burger,3,8.0,24.0,43,4,True
+R11065,2025-05-12,13,Mall,Dine-in,Main,Falafel Wrap,1,4.5,4.5,,4,True
+R11066,2025-05-12,13,Downtown,Takeaway,Main,Chicken Shawarma,4,6.5,26.0,,5,True
+R11067,2025-05-12,20,Mall,Dine-in,Main,Beef Burger,5,8.0,40.0,,4,True
+R11068,2025-05-12,20,Mall,Takeaway,Drinks,Coffee,1,2.0,2.0,,5,True
+R11069,2025-05-12,23,Mall,Dine-in,Main,Mixed Grill,1,16.0,16.0,,4,True
+R11070,2025-05-13,13,Mall,Dine-in,Drinks,Soft Drink,3,1.5,4.5,,3,True
+R11071,2025-05-13,15,Downtown,Takeaway,Main,Chicken Shawarma,1,6.5,6.5,,4,True
+R11072,2025-05-13,17,University,Takeaway,Drinks,Coffee,1,2.0,2.0,,4,True
+R11073,2025-05-13,20,University,Takeaway,Main,Chicken Shawarma,3,6.5,19.5,,4,True
+R11074,2025-05-13,20,Downtown,Delivery,Main,Falafel Wrap,3,4.5,13.5,44,3,True
+R11075,2025-05-13,20,University,Delivery,Drinks,Fresh Juice,3,3.0,9.0,44,3,True
+R11076,2025-05-13,21,Mall,Delivery,Dessert,Ice Cream,4,3.0,12.0,35,4,True
+R11077,2025-05-14,13,Downtown,Takeaway,Main,Grilled Chicken Plate,6,11.0,66.0,,5,True
+R11078,2025-05-14,15,University,Takeaway,Drinks,Fresh Juice,1,3.0,3.0,,4,True
+R11079,2025-05-14,23,Mall,Dine-in,Drinks,Fresh Juice,6,3.0,18.0,,4,True
+R11080,2025-05-15,12,Downtown,Dine-in,Drinks,Fresh Juice,4,3.0,12.0,,3,True
+R11081,2025-05-15,15,University,Takeaway,Main,Mixed Grill,1,16.0,16.0,,4,True
+R11082,2025-05-15,17,Mall,Delivery,Drinks,Soft Drink,3,1.5,4.5,41,4,True
+R11083,2025-05-15,19,University,Delivery,Main,Grilled Chicken Plate,3,11.0,33.0,46,4,True
+R11084,2025-05-15,19,University,Takeaway,Drinks,Coffee,1,2.0,2.0,,4,True
+R11085,2025-05-15,20,Downtown,Dine-in,Main,Grilled Chicken Plate,1,11.0,11.0,,4,True
+R11086,2025-05-15,20,University,Takeaway,Main,Beef Burger,3,8.0,24.0,,4,True
+R11087,2025-05-15,21,University,Delivery,Main,Beef Burger,2,8.0,16.0,57,2,True
+R11088,2025-05-16,11,University,Takeaway,Drinks,Soft Drink,2,1.5,3.0,,5,True
+R11089,2025-05-16,11,University,Takeaway,Drinks,Fresh Juice,3,3.0,9.0,,4,True
+R11090,2025-05-16,11,Mall,Delivery,Main,Beef Burger,2,8.0,16.0,40,2,True
+R11091,2025-05-16,13,University,Takeaway,Drinks,Soft Drink,2,1.5,3.0,,3,True
+R11092,2025-05-16,13,Mall,Dine-in,Main,Grilled Chicken Plate,2,11.0,22.0,,5,True
+R11093,2025-05-16,14,University,Takeaway,Drinks,Coffee,1,2.0,2.0,,5,True
+R11094,2025-05-16,14,Mall,Dine-in,Drinks,Fresh Juice,1,3.0,3.0,,5,True
+R11095,2025-05-16,16,Mall,Dine-in,Drinks,Coffee,2,2.0,4.0,,5,True
+R11096,2025-05-16,17,Mall,Dine-in,Drinks,Soft Drink,4,1.5,6.0,,5,True
+R11097,2025-05-16,19,Mall,Takeaway,Main,Chicken Shawarma,3,6.5,19.5,,4,True
+R11098,2025-05-16,19,Downtown,Takeaway,Main,Beef Burger,3,8.0,24.0,,5,True
+R11099,2025-05-16,20,Mall,Dine-in,Main,Grilled Chicken Plate,2,11.0,22.0,,4,True
+R11100,2025-05-16,20,University,Takeaway,Main,Falafel Wrap,3,4.5,13.5,,,False
+R11101,2025-05-16,23,Mall,Delivery,Main,Mixed Grill,2,16.0,32.0,45,,False
+R11102,2025-05-16,23,Mall,Takeaway,Dessert,Kunafa,1,4.5,4.5,,5,True
+R11103,2025-05-17,12,Mall,Dine-in,Main,Chicken Shawarma,1,6.5,6.5,,3,True
+R11104,2025-05-17,12,Downtown,Takeaway,Main,Chicken Shawarma,1,6.5,6.5,,5,True
+R11105,2025-05-17,12,Downtown,Delivery,Main,Falafel Wrap,3,4.5,13.5,41,4,True
+R11106,2025-05-17,13,University,Dine-in,Sides,Hummus,1,3.5,3.5,,4,True
+R11107,2025-05-17,13,University,Takeaway,Dessert,Kunafa,1,4.5,4.5,,3,True
+R11108,2025-05-17,13,Downtown,Dine-in,Sides,Fattoush,3,4.0,12.0,,5,True
+R11109,2025-05-17,13,Mall,Takeaway,Main,Chicken Shawarma,3,6.5,19.5,,4,True
+R11110,2025-05-17,13,Downtown,Dine-in,Main,Falafel Wrap,2,4.5,9.0,,3,True
+R11111,2025-05-17,13,Mall,Dine-in,Drinks,Soft Drink,2,1.5,3.0,,3,True
+R11112,2025-05-17,15,Downtown,Delivery,Main,Grilled Chicken Plate,1,11.0,11.0,31,4,True
+R11113,2025-05-17,17,Downtown,Dine-in,Main,Falafel Wrap,4,4.5,18.0,,,False
+R11114,2025-05-17,19,Mall,Dine-in,Drinks,Coffee,4,2.0,8.0,,5,True
+R11115,2025-05-17,19,Downtown,Takeaway,Drinks,Fresh Juice,3,3.0,9.0,,4,True
+R11116,2025-05-17,19,Mall,Dine-in,Main,Falafel Wrap,2,4.5,9.0,,4,True
+R11117,2025-05-17,20,Downtown,Delivery,Main,Grilled Chicken Plate,3,11.0,33.0,22,4,True
+R11118,2025-05-17,20,Downtown,Dine-in,Main,Chicken Shawarma,2,6.5,13.0,,3,True
+R11119,2025-05-17,20,Mall,Takeaway,Drinks,Soft Drink,1,1.5,1.5,,5,True
+R11120,2025-05-18,13,Downtown,Dine-in,Main,Mixed Grill,6,16.0,96.0,,5,True
+R11121,2025-05-18,18,University,Dine-in,Sides,Fries,1,2.5,2.5,,,False
+R11122,2025-05-18,20,Mall,Dine-in,Main,Falafel Wrap,1,4.5,4.5,,4,True
+R11123,2025-05-18,21,Mall,Takeaway,Main,Mixed Grill,3,16.0,48.0,,4,True
+R11124,2025-05-18,21,University,Takeaway,Drinks,Coffee,1,2.0,2.0,,5,True
+R11125,2025-05-19,11,Mall,Dine-in,Drinks,Coffee,1,2.0,2.0,,4,True
+R11126,2025-05-19,13,University,Dine-in,Drinks,Soft Drink,2,1.5,3.0,,4,True
+R11127,2025-05-19,18,Mall,Takeaway,Main,Beef Burger,1,8.0,8.0,,3,True
+R11128,2025-05-19,20,Mall,Dine-in,Main,Grilled Chicken Plate,3,11.0,33.0,,5,True
+R11129,2025-05-19,20,Mall,Dine-in,Drinks,Coffee,3,2.0,6.0,,4,True
+R11130,2025-05-19,20,Mall,Delivery,Main,Beef Burger,1,8.0,8.0,33,4,True
+R11131,2025-05-19,21,Mall,Dine-in,Main,Mixed Grill,3,16.0,48.0,,2,True
+R11132,2025-05-20,14,University,Takeaway,Main,Falafel Wrap,1,4.5,4.5,,4,True
+R11133,2025-05-20,15,University,Takeaway,Drinks,Coffee,2,2.0,4.0,,4,True
+R11134,2025-05-20,17,University,Dine-in,Main,Beef Burger,1,8.0,8.0,,5,True
+R11135,2025-05-20,21,Mall,Dine-in,Drinks,Soft Drink,1,1.5,1.5,,5,True
+R11136,2025-05-20,21,Downtown,Delivery,Main,Chicken Shawarma,4,6.5,26.0,39,4,True
+R11137,2025-05-20,23,Mall,Takeaway,Sides,Fries,1,2.5,2.5,,5,True
+R11138,2025-05-21,12,Mall,Dine-in,Sides,Hummus,4,3.5,14.0,,4,True
+R11139,2025-05-21,13,Downtown,Delivery,Main,Mixed Grill,4,16.0,64.0,42,3,True
+R11140,2025-05-21,13,Downtown,Dine-in,Drinks,Soft Drink,4,1.5,6.0,,4,True
+R11141,2025-05-21,13,Downtown,Dine-in,Drinks,Soft Drink,2,1.5,3.0,,4,True
+R11142,2025-05-21,13,Downtown,Dine-in,Sides,Hummus,1,3.5,3.5,,4,True
+R11143,2025-05-21,13,University,Delivery,Drinks,Fresh Juice,2,3.0,6.0,61,2,True
+R11144,2025-05-21,13,University,Takeaway,Main,Falafel Wrap,2,4.5,9.0,,5,True
+R11145,2025-05-21,13,University,Takeaway,Main,Mixed Grill,2,16.0,32.0,,4,True
+R11146,2025-05-21,14,University,Delivery,Main,Falafel Wrap,1,4.5,4.5,27,3,True
+R11147,2025-05-21,15,Mall,Dine-in,Dessert,Kunafa,2,4.5,9.0,,4,True
+R11148,2025-05-21,18,University,Dine-in,Drinks,Fresh Juice,3,3.0,9.0,,5,True
+R11149,2025-05-21,18,Downtown,Dine-in,Main,Beef Burger,2,8.0,16.0,,4,True
+R11150,2025-05-21,22,Downtown,Delivery,Dessert,Ice Cream,3,3.0,9.0,21,4,True
+R11151,2025-05-21,23,Downtown,Dine-in,Main,Mixed Grill,1,16.0,16.0,,4,True
+R11152,2025-05-22,11,University,Delivery,Main,Beef Burger,1,8.0,8.0,55,3,True
+R11153,2025-05-22,11,Downtown,Dine-in,Dessert,Kunafa,2,4.5,9.0,,4,True
+R11154,2025-05-22,12,University,Delivery,Main,Chicken Shawarma,2,6.5,13.0,27,4,True
+R11155,2025-05-22,14,Downtown,Dine-in,Sides,Fries,1,2.5,2.5,,5,True
+R11156,2025-05-22,18,Mall,Dine-in,Main,Beef Burger,2,8.0,16.0,,5,True
+R11157,2025-05-22,20,University,Delivery,Main,Grilled Chicken Plate,2,11.0,22.0,48,4,True
+R11158,2025-05-23,12,Mall,Dine-in,Main,Falafel Wrap,3,4.5,13.5,,5,True
+R11159,2025-05-23,12,Mall,Delivery,Main,Chicken Shawarma,2,6.5,13.0,30,4,True
+R11160,2025-05-23,13,Mall,Dine-in,Dessert,Kunafa,1,4.5,4.5,,3,True
+R11161,2025-05-23,14,Downtown,Dine-in,Main,Mixed Grill,4,16.0,64.0,,4,True
+R11162,2025-05-23,14,Mall,Dine-in,Dessert,Ice Cream,1,3.0,3.0,,4,True
+R11163,2025-05-23,14,Downtown,Dine-in,Main,Beef Burger,1,8.0,8.0,,4,True
+R11164,2025-05-23,14,University,Takeaway,Main,Chicken Shawarma,3,6.5,19.5,,5,True
+R11165,2025-05-23,19,Downtown,Delivery,Main,Beef Burger,2,8.0,16.0,28,3,True
+R11166,2025-05-23,19,University,Dine-in,Sides,Fries,1,2.5,2.5,,5,True
+R11167,2025-05-23,20,Downtown,Delivery,Main,Beef Burger,4,8.0,32.0,70,2,True
+R11168,2025-05-23,20,Downtown,Dine-in,Sides,Fries,2,2.5,5.0,,5,True
+R11169,2025-05-23,21,University,Takeaway,Main,Grilled Chicken Plate,2,11.0,22.0,,4,True
+R11170,2025-05-24,12,Downtown,Dine-in,Main,Grilled Chicken Plate,1,11.0,11.0,,5,True
+R11171,2025-05-24,13,University,Takeaway,Main,Chicken Shawarma,1,6.5,6.5,,4,True
+R11172,2025-05-24,13,University,Dine-in,Sides,Fries,1,2.5,2.5,,4,True
+R11173,2025-05-24,15,University,Delivery,Dessert,Ice Cream,2,3.0,6.0,21,5,True
+R11174,2025-05-24,18,Downtown,Delivery,Main,Falafel Wrap,2,4.5,9.0,44,3,True
+R11175,2025-05-24,18,Mall,Dine-in,Main,Grilled Chicken Plate,1,11.0,11.0,,5,True
+R11176,2025-05-24,19,Mall,Dine-in,Sides,Fries,6,2.5,15.0,,4,True
+R11177,2025-05-24,20,Mall,Delivery,Main,Grilled Chicken Plate,3,11.0,33.0,41,4,True
+R11178,2025-05-24,20,Mall,Takeaway,Drinks,Fresh Juice,3,3.0,9.0,,4,True
+R11179,2025-05-24,20,Mall,Dine-in,Main,Grilled Chicken Plate,3,11.0,33.0,,4,True
+R11180,2025-05-24,20,University,Takeaway,Sides,Fattoush,1,4.0,4.0,,4,True
+R11181,2025-05-24,21,Mall,Dine-in,Drinks,Coffee,1,2.0,2.0,,5,True
+R11182,2025-05-25,13,Downtown,Dine-in,Main,Chicken Shawarma,5,6.5,32.5,,5,True
+R11183,2025-05-25,16,Mall,Delivery,Main,Grilled Chicken Plate,5,11.0,55.0,39,4,True
+R11184,2025-05-25,20,Downtown,Delivery,Sides,Fries,2,2.5,5.0,50,,False
+R11185,2025-05-25,20,Mall,Dine-in,Sides,Fries,1,2.5,2.5,,,False
+R11186,2025-05-25,21,Mall,Takeaway,Main,Falafel Wrap,2,4.5,9.0,,4,True
+R11187,2025-05-25,21,Downtown,Delivery,Dessert,Ice Cream,1,3.0,3.0,24,4,True
+R11188,2025-05-26,13,University,Takeaway,Main,Chicken Shawarma,1,6.5,6.5,,4,True
+R11189,2025-05-26,14,University,Takeaway,Sides,Fries,2,2.5,5.0,,5,True
+R11190,2025-05-26,19,Mall,Takeaway,Dessert,Kunafa,1,4.5,4.5,,4,True
+R11191,2025-05-26,20,Downtown,Delivery,Main,Falafel Wrap,4,4.5,18.0,12,,False
+R11192,2025-05-26,22,University,Takeaway,Drinks,Fresh Juice,1,3.0,3.0,,4,True
+R11193,2025-05-27,13,Downtown,Takeaway,Dessert,Kunafa,1,4.5,4.5,,4,True
+R11194,2025-05-27,13,Mall,Delivery,Drinks,Soft Drink,3,1.5,4.5,30,5,True
+R11195,2025-05-27,13,University,Takeaway,Drinks,Coffee,1,2.0,2.0,,3,True
+R11196,2025-05-27,14,Downtown,Delivery,Main,Beef Burger,4,8.0,32.0,26,4,True
+R11197,2025-05-27,14,Downtown,Delivery,Main,Grilled Chicken Plate,6,11.0,66.0,38,4,True
+R11198,2025-05-27,16,University,Dine-in,Main,Grilled Chicken Plate,1,11.0,11.0,,3,True
+R11199,2025-05-27,19,Downtown,Delivery,Sides,Fries,3,2.5,7.5,17,,False
+R11200,2025-05-27,19,Mall,Dine-in,Main,Mixed Grill,4,16.0,64.0,,4,True
+R11201,2025-05-27,22,Mall,Dine-in,Drinks,Coffee,2,2.0,4.0,,4,True
+R11202,2025-05-27,22,Mall,Dine-in,Drinks,Coffee,2,2.0,4.0,,4,True
+R11203,2025-05-28,13,Downtown,Dine-in,Main,Beef Burger,1,8.0,8.0,,5,True
+R11204,2025-05-28,15,University,Takeaway,Drinks,Coffee,2,2.0,4.0,,5,True
+R11205,2025-05-28,20,Mall,Dine-in,Drinks,Coffee,4,2.0,8.0,,5,True
+R11206,2025-05-28,20,Downtown,Takeaway,Drinks,Coffee,2,2.0,4.0,,4,True
+R11207,2025-05-28,21,Mall,Takeaway,Main,Mixed Grill,1,16.0,16.0,,3,True
+R11208,2025-05-29,10,University,Takeaway,Main,Chicken Shawarma,1,6.5,6.5,,3,True
+R11209,2025-05-29,11,Downtown,Delivery,Sides,Fattoush,3,4.0,12.0,37,3,True
+R11210,2025-05-29,13,University,Delivery,Drinks,Soft Drink,2,1.5,3.0,38,4,True
+R11211,2025-05-29,14,Downtown,Delivery,Sides,Fries,2,2.5,5.0,33,4,True
+R11212,2025-05-29,14,University,Delivery,Main,Mixed Grill,3,16.0,48.0,40,2,True
+R11213,2025-05-29,15,Mall,Dine-in,Main,Chicken Shawarma,2,6.5,13.0,,4,True
+R11214,2025-05-29,15,Mall,Dine-in,Dessert,Ice Cream,6,3.0,18.0,,4,True
+R11215,2025-05-29,19,Mall,Delivery,Main,Falafel Wrap,2,4.5,9.0,74,2,True
+R11216,2025-05-29,21,University,Delivery,Dessert,Kunafa,1,4.5,4.5,30,5,True
+R11217,2025-05-30,13,Downtown,Delivery,Main,Chicken Shawarma,3,6.5,19.5,43,4,True
+R11218,2025-05-30,13,Mall,Dine-in,Drinks,Coffee,2,2.0,4.0,,,False
+R11219,2025-05-30,13,University,Takeaway,Drinks,Fresh Juice,2,3.0,6.0,,5,True
+R11220,2025-05-30,14,University,Takeaway,Main,Grilled Chicken Plate,2,11.0,22.0,,4,True
+R11221,2025-05-30,14,Mall,Delivery,Main,Mixed Grill,1,16.0,16.0,34,4,True
+R11222,2025-05-30,14,Mall,Dine-in,Main,Grilled Chicken Plate,2,11.0,22.0,,,False
+R11223,2025-05-30,15,University,Takeaway,Drinks,Coffee,3,2.0,6.0,,5,True
+R11224,2025-05-30,18,Downtown,Dine-in,Main,Mixed Grill,3,16.0,48.0,,,False
+R11225,2025-05-30,19,Mall,Delivery,Dessert,Ice Cream,2,3.0,6.0,32,4,True
+R11226,2025-05-30,20,Downtown,Takeaway,Drinks,Fresh Juice,3,3.0,9.0,,3,True
+R11227,2025-05-30,21,Downtown,Takeaway,Drinks,Fresh Juice,1,3.0,3.0,,4,True
+R11228,2025-05-30,22,University,Delivery,Main,Chicken Shawarma,1,6.5,6.5,37,3,True
+R11229,2025-05-31,12,Mall,Dine-in,Drinks,Fresh Juice,2,3.0,6.0,,4,True
+R11230,2025-05-31,13,University,Delivery,Dessert,Ice Cream,1,3.0,3.0,23,4,True
+R11231,2025-05-31,14,University,Takeaway,Drinks,Coffee,1,2.0,2.0,,5,True
+R11232,2025-05-31,15,Mall,Dine-in,Main,Mixed Grill,5,16.0,80.0,,4,True
+R11233,2025-05-31,18,University,Dine-in,Main,Falafel Wrap,2,4.5,9.0,,3,True
+R11234,2025-05-31,18,Mall,Dine-in,Main,Beef Burger,3,8.0,24.0,,4,True
+R11235,2025-05-31,19,University,Dine-in,Main,Mixed Grill,1,16.0,16.0,,5,True
+R11236,2025-05-31,20,Mall,Delivery,Main,Beef Burger,1,8.0,8.0,37,3,True
+R11237,2025-05-31,21,University,Takeaway,Main,Falafel Wrap,1,4.5,4.5,,5,True
+R11238,2025-06-01,13,Downtown,Dine-in,Sides,Fattoush,5,4.0,20.0,,5,True
+R11239,2025-06-01,13,University,Takeaway,Main,Beef Burger,1,8.0,8.0,,4,True
+R11240,2025-06-01,13,University,Takeaway,Dessert,Kunafa,1,4.5,4.5,,5,True
+R11241,2025-06-01,14,University,Takeaway,Drinks,Fresh Juice,1,3.0,3.0,,4,True
+R11242,2025-06-01,16,Downtown,Dine-in,Main,Falafel Wrap,5,4.5,22.5,,4,True
+R11243,2025-06-01,19,University,Delivery,Sides,Hummus,2,3.5,7.0,40,3,True
+R11244,2025-06-01,21,University,Dine-in,Drinks,Coffee,1,2.0,2.0,,,False
+R11245,2025-06-02,14,Downtown,Dine-in,Drinks,Fresh Juice,3,3.0,9.0,,,False
+R11246,2025-06-02,17,Mall,Takeaway,Drinks,Coffee,5,2.0,10.0,,4,True
+R11247,2025-06-02,18,Downtown,Delivery,Main,Mixed Grill,5,16.0,80.0,19,,False
+R11248,2025-06-02,18,Downtown,Dine-in,Main,Beef Burger,4,8.0,32.0,,4,True
+R11249,2025-06-02,19,Downtown,Dine-in,Main,Beef Burger,1,8.0,8.0,,4,True
+R11250,2025-06-02,19,Downtown,Dine-in,Drinks,Coffee,2,2.0,4.0,,5,True
+R11251,2025-06-02,20,Downtown,Dine-in,Drinks,Soft Drink,4,1.5,6.0,,,False
+R11252,2025-06-02,20,University,Takeaway,Sides,Fries,1,2.5,2.5,,5,True
+R11253,2025-06-02,23,Downtown,Dine-in,Main,Beef Burger,1,8.0,8.0,,4,True
+R11254,2025-06-03,13,University,Dine-in,Dessert,Ice Cream,1,3.0,3.0,,5,True
+R11255,2025-06-03,13,Mall,Dine-in,Main,Grilled Chicken Plate,6,11.0,66.0,,,False
+R11256,2025-06-03,13,Mall,Takeaway,Sides,Hummus,2,3.5,7.0,,4,True
+R11257,2025-06-03,18,University,Takeaway,Dessert,Kunafa,1,4.5,4.5,,5,True
+R11258,2025-06-03,19,Mall,Dine-in,Sides,Fries,3,2.5,7.5,,3,True
+R11259,2025-06-03,19,Mall,Takeaway,Sides,Fattoush,4,4.0,16.0,,4,True
+R11260,2025-06-03,19,Mall,Dine-in,Drinks,Coffee,1,2.0,2.0,,5,True
+R11261,2025-06-03,21,Mall,Delivery,Main,Mixed Grill,3,16.0,48.0,39,4,True
+R11262,2025-06-04,13,University,Takeaway,Drinks,Soft Drink,1,1.5,1.5,,5,True
+R11263,2025-06-04,14,Mall,Dine-in,Main,Grilled Chicken Plate,1,11.0,11.0,,5,True
+R11264,2025-06-04,14,University,Dine-in,Main,Beef Burger,3,8.0,24.0,,5,True
+R11265,2025-06-04,20,Mall,Dine-in,Dessert,Kunafa,5,4.5,22.5,,5,True
+R11266,2025-06-04,22,Downtown,Dine-in,Main,Mixed Grill,4,16.0,64.0,,4,True
+R11267,2025-06-05,14,Downtown,Delivery,Drinks,Soft Drink,1,1.5,1.5,49,3,True
+R11268,2025-06-05,14,University,Dine-in,Main,Beef Burger,2,8.0,16.0,,3,True
+R11269,2025-06-05,16,Downtown,Delivery,Dessert,Kunafa,3,4.5,13.5,15,3,True
+R11270,2025-06-05,19,University,Dine-in,Main,Grilled Chicken Plate,3,11.0,33.0,,5,True
+R11271,2025-06-05,20,Mall,Takeaway,Sides,Hummus,1,3.5,3.5,,4,True
+R11272,2025-06-05,20,University,Delivery,Main,Chicken Shawarma,4,6.5,26.0,40,3,True
+R11273,2025-06-05,21,Mall,Dine-in,Main,Mixed Grill,1,16.0,16.0,,5,True
+R11274,2025-06-05,21,Downtown,Dine-in,Sides,Fries,4,2.5,10.0,,4,True
+R11275,2025-06-06,11,Mall,Delivery,Sides,Fattoush,4,4.0,16.0,35,4,True
+R11276,2025-06-06,12,Mall,Dine-in,Main,Chicken Shawarma,2,6.5,13.0,,4,True
+R11277,2025-06-06,13,University,Delivery,Main,Beef Burger,1,8.0,8.0,24,4,True
+R11278,2025-06-06,17,Downtown,Delivery,Main,Beef Burger,2,8.0,16.0,44,3,True
+R11279,2025-06-06,19,Mall,Takeaway,Main,Mixed Grill,5,16.0,80.0,,5,True
+R11280,2025-06-06,20,Mall,Takeaway,Main,Beef Burger,4,8.0,32.0,,,False
+R11281,2025-06-06,20,Downtown,Dine-in,Main,Falafel Wrap,4,4.5,18.0,,5,True
+R11282,2025-06-06,20,Downtown,Dine-in,Main,Mixed Grill,2,16.0,32.0,,5,True
+R11283,2025-06-06,20,Mall,Dine-in,Drinks,Coffee,1,2.0,2.0,,4,True
+R11284,2025-06-06,21,Downtown,Takeaway,Drinks,Fresh Juice,3,3.0,9.0,,4,True
+R11285,2025-06-07,10,Mall,Takeaway,Main,Chicken Shawarma,4,6.5,26.0,,5,True
+R11286,2025-06-07,14,Downtown,Dine-in,Drinks,Soft Drink,2,1.5,3.0,,3,True
+R11287,2025-06-07,19,Downtown,Takeaway,Drinks,Coffee,1,2.0,2.0,,5,True
+R11288,2025-06-07,20,Mall,Takeaway,Main,Mixed Grill,2,16.0,32.0,,5,True
+R11289,2025-06-07,21,Downtown,Takeaway,Drinks,Soft Drink,1,1.5,1.5,,5,True
+R11290,2025-06-08,13,Mall,Delivery,Drinks,Fresh Juice,1,3.0,3.0,20,5,True
+R11291,2025-06-08,15,Downtown,Dine-in,Main,Mixed Grill,2,16.0,32.0,,4,True
+R11292,2025-06-08,19,Downtown,Delivery,Dessert,Ice Cream,4,3.0,12.0,35,4,True
+R11293,2025-06-08,20,Downtown,Dine-in,Main,Mixed Grill,1,16.0,16.0,,5,True
+R11294,2025-06-08,21,University,Takeaway,Main,Grilled Chicken Plate,1,11.0,11.0,,5,True
+R11295,2025-06-08,21,University,Delivery,Dessert,Ice Cream,1,3.0,3.0,38,5,True
+R11296,2025-06-09,12,Downtown,Dine-in,Drinks,Coffee,2,2.0,4.0,,3,True
+R11297,2025-06-09,13,Downtown,Dine-in,Drinks,Fresh Juice,1,3.0,3.0,,4,True
+R11298,2025-06-09,13,University,Takeaway,Main,Beef Burger,2,8.0,16.0,,4,True
+R11299,2025-06-09,13,Downtown,Delivery,Dessert,Ice Cream,3,3.0,9.0,22,,False
+R11300,2025-06-09,14,Mall,Dine-in,Drinks,Coffee,2,2.0,4.0,,,False
+R11301,2025-06-09,14,Mall,Dine-in,Dessert,Kunafa,3,4.5,13.5,,4,True
+R11302,2025-06-09,14,University,Takeaway,Main,Grilled Chicken Plate,2,11.0,22.0,,4,True
+R11303,2025-06-09,14,University,Takeaway,Main,Falafel Wrap,2,4.5,9.0,,4,True
+R11304,2025-06-09,19,Mall,Delivery,Sides,Fries,6,2.5,15.0,40,4,True
+R11305,2025-06-09,19,Mall,Dine-in,Main,Beef Burger,5,8.0,40.0,,5,True
+R11306,2025-06-09,20,Mall,Takeaway,Main,Grilled Chicken Plate,1,11.0,11.0,,4,True
+R11307,2025-06-09,20,Mall,Delivery,Main,Beef Burger,2,8.0,16.0,56,2,True
+R11308,2025-06-09,20,Mall,Dine-in,Main,Grilled Chicken Plate,2,11.0,22.0,,4,True
+R11309,2025-06-09,21,Downtown,Dine-in,Sides,Fries,1,2.5,2.5,,4,True
+R11310,2025-06-09,21,Mall,Dine-in,Drinks,Coffee,2,2.0,4.0,,5,True
+R11311,2025-06-09,23,University,Takeaway,Sides,Fries,2,2.5,5.0,,5,True
+R11312,2025-06-10,10,University,Takeaway,Sides,Fattoush,1,4.0,4.0,,4,True
+R11313,2025-06-10,10,University,Delivery,Main,Chicken Shawarma,2,6.5,13.0,33,3,True
+R11314,2025-06-10,12,Downtown,Delivery,Dessert,Ice Cream,2,3.0,6.0,49,3,True
+R11315,2025-06-10,18,University,Dine-in,Main,Beef Burger,1,8.0,8.0,,4,True
+R11316,2025-06-10,19,University,Takeaway,Main,Chicken Shawarma,1,6.5,6.5,,4,True
+R11317,2025-06-10,19,Downtown,Dine-in,Main,Mixed Grill,3,16.0,48.0,,,False
+R11318,2025-06-10,19,University,Delivery,Dessert,Kunafa,1,4.5,4.5,48,2,True
+R11319,2025-06-10,20,University,Takeaway,Main,Chicken Shawarma,1,6.5,6.5,,4,True
+R11320,2025-06-10,20,Mall,Dine-in,Main,Chicken Shawarma,2,6.5,13.0,,3,True
+R11321,2025-06-10,21,Mall,Dine-in,Drinks,Soft Drink,1,1.5,1.5,,4,True
+R11322,2025-06-11,13,Mall,Dine-in,Main,Grilled Chicken Plate,1,11.0,11.0,,,False
+R11323,2025-06-11,14,Downtown,Delivery,Drinks,Fresh Juice,2,3.0,6.0,30,4,True
+R11324,2025-06-11,14,Downtown,Dine-in,Dessert,Ice Cream,3,3.0,9.0,,4,True
+R11325,2025-06-11,15,Downtown,Takeaway,Drinks,Coffee,2,2.0,4.0,,4,True
+R11326,2025-06-11,16,University,Takeaway,Main,Chicken Shawarma,2,6.5,13.0,,4,True
+R11327,2025-06-11,21,Mall,Delivery,Sides,Hummus,1,3.5,3.5,44,4,True
+R11328,2025-06-11,21,University,Takeaway,Dessert,Ice Cream,2,3.0,6.0,,4,True
+R11329,2025-06-12,12,University,Delivery,Dessert,Kunafa,1,4.5,4.5,12,4,True
+R11330,2025-06-12,13,Mall,Dine-in,Main,Mixed Grill,1,16.0,16.0,,4,True
+R11331,2025-06-12,13,University,Takeaway,Sides,Fries,1,2.5,2.5,,4,True
+R11332,2025-06-12,13,University,Dine-in,Main,Falafel Wrap,1,4.5,4.5,,5,True
+R11333,2025-06-12,13,University,Takeaway,Drinks,Coffee,1,2.0,2.0,,5,True
+R11334,2025-06-12,14,Downtown,Takeaway,Dessert,Ice Cream,2,3.0,6.0,,4,True
+R11335,2025-06-12,19,Downtown,Dine-in,Main,Chicken Shawarma,4,6.5,26.0,,4,True
+R11336,2025-06-12,20,Downtown,Dine-in,Drinks,Coffee,2,2.0,4.0,,5,True
+R11337,2025-06-13,11,Mall,Dine-in,Dessert,Ice Cream,3,3.0,9.0,,4,True
+R11338,2025-06-13,13,Mall,Dine-in,Main,Falafel Wrap,2,4.5,9.0,,,False
+R11339,2025-06-13,14,Mall,Takeaway,Sides,Fattoush,1,4.0,4.0,,4,True
+R11340,2025-06-13,16,Downtown,Dine-in,Main,Mixed Grill,2,16.0,32.0,,5,True
+R11341,2025-06-13,16,Mall,Delivery,Drinks,Soft Drink,2,1.5,3.0,45,,False
+R11342,2025-06-13,19,University,Dine-in,Main,Chicken Shawarma,1,6.5,6.5,,5,True
+R11343,2025-06-13,19,Mall,Takeaway,Main,Mixed Grill,3,16.0,48.0,,3,True
+R11344,2025-06-13,20,University,Delivery,Sides,Fattoush,4,4.0,16.0,37,4,True
+R11345,2025-06-13,21,Mall,Delivery,Sides,Fattoush,1,4.0,4.0,50,4,True
+R11346,2025-06-13,22,Mall,Delivery,Drinks,Fresh Juice,2,3.0,6.0,39,4,True
+R11347,2025-06-14,13,University,Takeaway,Main,Falafel Wrap,3,4.5,13.5,,4,True
+R11348,2025-06-14,13,Downtown,Delivery,Drinks,Fresh Juice,1,3.0,3.0,41,3,True
+R11349,2025-06-14,14,University,Dine-in,Drinks,Soft Drink,1,1.5,1.5,,4,True
+R11350,2025-06-14,14,Mall,Dine-in,Drinks,Soft Drink,1,1.5,1.5,,5,True
+R11351,2025-06-14,14,Mall,Dine-in,Main,Beef Burger,2,8.0,16.0,,4,True
+R11352,2025-06-14,14,Mall,Dine-in,Main,Beef Burger,4,8.0,32.0,,,False
+R11353,2025-06-14,14,Mall,Takeaway,Main,Beef Burger,2,8.0,16.0,,,False
+R11354,2025-06-14,18,Downtown,Delivery,Main,Chicken Shawarma,2,6.5,13.0,45,3,True
+R11355,2025-06-14,19,Mall,Dine-in,Main,Grilled Chicken Plate,3,11.0,33.0,,4,True
+R11356,2025-06-14,20,Downtown,Dine-in,Main,Mixed Grill,1,16.0,16.0,,3,True
+R11357,2025-06-14,20,Mall,Dine-in,Drinks,Coffee,2,2.0,4.0,,4,True
+R11358,2025-06-14,20,Mall,Dine-in,Main,Mixed Grill,3,16.0,48.0,,5,True
+R11359,2025-06-14,21,Downtown,Dine-in,Main,Grilled Chicken Plate,5,11.0,55.0,,5,True
+R11360,2025-06-15,12,Mall,Dine-in,Main,Mixed Grill,2,16.0,32.0,,3,True
+R11361,2025-06-15,12,University,Takeaway,Drinks,Coffee,1,2.0,2.0,,4,True
+R11362,2025-06-15,16,Downtown,Dine-in,Main,Chicken Shawarma,3,6.5,19.5,,5,True
+R11363,2025-06-15,16,Mall,Dine-in,Main,Beef Burger,3,8.0,24.0,,4,True
+R11364,2025-06-15,17,Mall,Dine-in,Sides,Fries,2,2.5,5.0,,5,True
+R11365,2025-06-15,21,Mall,Takeaway,Sides,Fattoush,1,4.0,4.0,,5,True
+R11366,2025-06-15,22,Downtown,Takeaway,Drinks,Coffee,1,2.0,2.0,,4,True
+R11367,2025-06-16,13,University,Dine-in,Main,Grilled Chicken Plate,3,11.0,33.0,,4,True
+R11368,2025-06-16,13,Mall,Dine-in,Sides,Fries,1,2.5,2.5,,4,True
+R11369,2025-06-16,16,Downtown,Dine-in,Main,Falafel Wrap,2,4.5,9.0,,4,True
+R11370,2025-06-16,17,Downtown,Delivery,Main,Beef Burger,4,8.0,32.0,42,3,True
+R11371,2025-06-16,18,University,Takeaway,Drinks,Fresh Juice,2,3.0,6.0,,4,True
+R11372,2025-06-16,18,University,Dine-in,Main,Falafel Wrap,1,4.5,4.5,,5,True
+R11373,2025-06-16,18,University,Takeaway,Drinks,Coffee,1,2.0,2.0,,4,True
+R11374,2025-06-16,20,Downtown,Dine-in,Main,Chicken Shawarma,1,6.5,6.5,,5,True
+R11375,2025-06-16,22,Mall,Dine-in,Main,Grilled Chicken Plate,4,11.0,44.0,,4,True
+R11376,2025-06-16,23,Downtown,Dine-in,Dessert,Ice Cream,2,3.0,6.0,,4,True
+R11377,2025-06-17,12,Mall,Takeaway,Main,Beef Burger,2,8.0,16.0,,5,True
+R11378,2025-06-17,12,University,Takeaway,Main,Grilled Chicken Plate,3,11.0,33.0,,4,True
+R11379,2025-06-17,13,Downtown,Delivery,Main,Mixed Grill,7,16.0,112.0,40,4,True
+R11380,2025-06-17,14,Mall,Dine-in,Dessert,Ice Cream,2,3.0,6.0,,4,True
+R11381,2025-06-17,15,Downtown,Takeaway,Main,Chicken Shawarma,3,6.5,19.5,,,False
+R11382,2025-06-17,19,University,Delivery,Sides,Fries,3,2.5,7.5,26,4,True
+R11383,2025-06-17,19,Mall,Dine-in,Main,Mixed Grill,1,16.0,16.0,,,False
+R11384,2025-06-17,20,University,Delivery,Main,Beef Burger,3,8.0,24.0,50,,False
+R11385,2025-06-17,20,Mall,Dine-in,Main,Chicken Shawarma,1,6.5,6.5,,3,True
+R11386,2025-06-18,12,Mall,Delivery,Drinks,Soft Drink,1,1.5,1.5,41,3,True
+R11387,2025-06-18,12,University,Dine-in,Sides,Fattoush,2,4.0,8.0,,,False
+R11388,2025-06-18,12,University,Takeaway,Main,Grilled Chicken Plate,1,11.0,11.0,,4,True
+R11389,2025-06-18,13,Mall,Dine-in,Drinks,Coffee,2,2.0,4.0,,3,True
+R11390,2025-06-18,18,University,Takeaway,Dessert,Kunafa,2,4.5,9.0,,4,True
+R11391,2025-06-18,19,Mall,Delivery,Drinks,Coffee,1,2.0,2.0,43,3,True
+R11392,2025-06-18,19,Downtown,Dine-in,Drinks,Fresh Juice,4,3.0,12.0,,4,True
+R11393,2025-06-18,19,University,Dine-in,Drinks,Fresh Juice,1,3.0,3.0,,4,True
+R11394,2025-06-18,20,Mall,Delivery,Sides,Hummus,2,3.5,7.0,54,1,True
+R11395,2025-06-18,22,University,Takeaway,Sides,Fries,1,2.5,2.5,,4,True
+R11396,2025-06-19,14,Mall,Dine-in,Sides,Hummus,5,3.5,17.5,,4,True
+R11397,2025-06-19,15,Mall,Dine-in,Main,Beef Burger,2,8.0,16.0,,,False
+R11398,2025-06-19,15,Mall,Dine-in,Dessert,Kunafa,3,4.5,13.5,,4,True
+R11399,2025-06-19,18,Mall,Delivery,Sides,Fries,2,2.5,5.0,40,,False
+R11400,2025-06-19,20,Mall,Dine-in,Sides,Fries,3,2.5,7.5,,4,True
+R11401,2025-06-19,20,Mall,Delivery,Sides,Hummus,1,3.5,3.5,41,,False
+R11402,2025-06-19,22,University,Takeaway,Main,Falafel Wrap,1,4.5,4.5,,4,True
+R11403,2025-06-20,12,University,Takeaway,Sides,Hummus,1,3.5,3.5,,5,True
+R11404,2025-06-20,12,Downtown,Dine-in,Main,Grilled Chicken Plate,5,11.0,55.0,,5,True
+R11405,2025-06-20,13,Downtown,Delivery,Main,Falafel Wrap,2,4.5,9.0,41,3,True
+R11406,2025-06-20,13,University,Dine-in,Sides,Fattoush,1,4.0,4.0,,4,True
+R11407,2025-06-20,14,University,Delivery,Dessert,Ice Cream,1,3.0,3.0,43,2,True
+R11408,2025-06-20,14,Mall,Dine-in,Dessert,Kunafa,1,4.5,4.5,,4,True
+R11409,2025-06-20,15,Downtown,Delivery,Main,Beef Burger,2,8.0,16.0,25,4,True
+R11410,2025-06-20,20,Downtown,Dine-in,Dessert,Kunafa,6,4.5,27.0,,4,True
+R11411,2025-06-20,20,University,Takeaway,Sides,Hummus,2,3.5,7.0,,5,True
+R11412,2025-06-20,20,Mall,Dine-in,Dessert,Ice Cream,1,3.0,3.0,,4,True
+R11413,2025-06-20,22,Mall,Dine-in,Main,Grilled Chicken Plate,1,11.0,11.0,,3,True
+R11414,2025-06-20,22,University,Takeaway,Sides,Fattoush,1,4.0,4.0,,4,True
+R11415,2025-06-20,23,University,Dine-in,Main,Mixed Grill,2,16.0,32.0,,4,True
+R11416,2025-06-21,11,Downtown,Dine-in,Drinks,Soft Drink,1,1.5,1.5,,4,True
+R11417,2025-06-21,11,Mall,Dine-in,Main,Chicken Shawarma,3,6.5,19.5,,4,True
+R11418,2025-06-21,11,Mall,Dine-in,Sides,Fattoush,3,4.0,12.0,,5,True
+R11419,2025-06-21,13,Downtown,Dine-in,Drinks,Fresh Juice,1,3.0,3.0,,5,True
+R11420,2025-06-21,14,University,Dine-in,Drinks,Soft Drink,1,1.5,1.5,,5,True
+R11421,2025-06-21,15,Downtown,Takeaway,Main,Chicken Shawarma,3,6.5,19.5,,,False
+R11422,2025-06-21,16,Mall,Delivery,Main,Chicken Shawarma,1,6.5,6.5,45,4,True
+R11423,2025-06-21,20,Downtown,Delivery,Drinks,Coffee,1,2.0,2.0,37,,False
+R11424,2025-06-21,20,University,Delivery,Drinks,Fresh Juice,2,3.0,6.0,43,4,True
+R11425,2025-06-21,20,Mall,Dine-in,Dessert,Kunafa,2,4.5,9.0,,5,True
+R11426,2025-06-21,22,Downtown,Delivery,Main,Grilled Chicken Plate,6,11.0,66.0,23,4,True
+R11427,2025-06-21,23,Mall,Delivery,Sides,Fries,5,2.5,12.5,30,5,True
+R11428,2025-06-22,10,University,Delivery,Sides,Hummus,1,3.5,3.5,48,4,True
+R11429,2025-06-22,13,University,Dine-in,Dessert,Ice Cream,2,3.0,6.0,,5,True
+R11430,2025-06-22,13,Mall,Dine-in,Sides,Fattoush,2,4.0,8.0,,5,True
+R11431,2025-06-22,14,Downtown,Dine-in,Dessert,Kunafa,3,4.5,13.5,,4,True
+R11432,2025-06-22,14,Downtown,Dine-in,Drinks,Fresh Juice,4,3.0,12.0,,,False
+R11433,2025-06-22,16,University,Delivery,Dessert,Kunafa,3,4.5,13.5,12,4,True
+R11434,2025-06-22,18,Downtown,Takeaway,Dessert,Ice Cream,4,3.0,12.0,,5,True
+R11435,2025-06-22,22,University,Delivery,Dessert,Kunafa,1,4.5,4.5,30,4,True
+R11436,2025-06-23,13,Mall,Takeaway,Main,Falafel Wrap,5,4.5,22.5,,5,True
+R11437,2025-06-23,14,University,Delivery,Main,Beef Burger,2,8.0,16.0,48,2,True
+R11438,2025-06-23,14,Mall,Dine-in,Drinks,Soft Drink,3,1.5,4.5,,4,True
+R11439,2025-06-23,14,Downtown,Dine-in,Main,Beef Burger,1,8.0,8.0,,4,True
+R11440,2025-06-23,15,Mall,Takeaway,Main,Chicken Shawarma,2,6.5,13.0,,5,True
+R11441,2025-06-23,16,Mall,Delivery,Main,Chicken Shawarma,2,6.5,13.0,47,3,True
+R11442,2025-06-23,18,Downtown,Takeaway,Drinks,Coffee,2,2.0,4.0,,5,True
+R11443,2025-06-23,19,Mall,Takeaway,Drinks,Coffee,3,2.0,6.0,,4,True
+R11444,2025-06-23,19,Mall,Delivery,Sides,Fattoush,1,4.0,4.0,46,2,True
+R11445,2025-06-23,20,University,Delivery,Dessert,Kunafa,1,4.5,4.5,43,4,True
+R11446,2025-06-23,22,Mall,Dine-in,Dessert,Ice Cream,2,3.0,6.0,,3,True
+R11447,2025-06-24,11,University,Takeaway,Drinks,Coffee,1,2.0,2.0,,4,True
+R11448,2025-06-24,12,Downtown,Takeaway,Main,Falafel Wrap,1,4.5,4.5,,4,True
+R11449,2025-06-24,13,University,Takeaway,Drinks,Soft Drink,2,1.5,3.0,,4,True
+R11450,2025-06-24,17,University,Dine-in,Main,Falafel Wrap,1,4.5,4.5,,5,True
+R11451,2025-06-24,18,Mall,Dine-in,Sides,Fattoush,2,4.0,8.0,,4,True
+R11452,2025-06-24,20,Mall,Dine-in,Drinks,Coffee,1,2.0,2.0,,5,True
+R11453,2025-06-24,20,Mall,Delivery,Main,Beef Burger,1,8.0,8.0,65,,False
+R11454,2025-06-24,20,Downtown,Dine-in,Sides,Fries,1,2.5,2.5,,5,True
+R11455,2025-06-24,21,Mall,Dine-in,Sides,Fattoush,2,4.0,8.0,,4,True
+R11456,2025-06-25,11,Downtown,Delivery,Main,Falafel Wrap,2,4.5,9.0,48,3,True
+R11457,2025-06-25,12,Mall,Delivery,Main,Grilled Chicken Plate,1,11.0,11.0,24,5,True
+R11458,2025-06-25,14,University,Dine-in,Dessert,Ice Cream,1,3.0,3.0,,5,True
+R11459,2025-06-25,15,Downtown,Dine-in,Main,Falafel Wrap,1,4.5,4.5,,5,True
+R11460,2025-06-25,21,Mall,Dine-in,Sides,Hummus,1,3.5,3.5,,4,True
+R11461,2025-06-25,21,Downtown,Takeaway,Main,Mixed Grill,1,16.0,16.0,,4,True
+R11462,2025-06-26,11,University,Takeaway,Main,Falafel Wrap,2,4.5,9.0,,5,True
+R11463,2025-06-26,11,Downtown,Dine-in,Drinks,Fresh Juice,3,3.0,9.0,,,False
+R11464,2025-06-26,20,Downtown,Dine-in,Sides,Fattoush,1,4.0,4.0,,5,True
+R11465,2025-06-27,13,University,Takeaway,Main,Chicken Shawarma,2,6.5,13.0,,4,True
+R11466,2025-06-27,13,Downtown,Takeaway,Dessert,Ice Cream,6,3.0,18.0,,3,True
+R11467,2025-06-27,13,University,Delivery,Sides,Fattoush,1,4.0,4.0,45,4,True
+R11468,2025-06-27,14,Downtown,Dine-in,Drinks,Coffee,5,2.0,10.0,,5,True
+R11469,2025-06-27,14,Mall,Dine-in,Sides,Fattoush,1,4.0,4.0,,4,True
+R11470,2025-06-27,14,Mall,Dine-in,Sides,Fries,1,2.5,2.5,,5,True
+R11471,2025-06-27,14,Downtown,Dine-in,Main,Mixed Grill,2,16.0,32.0,,5,True
+R11472,2025-06-27,18,Mall,Dine-in,Sides,Fattoush,2,4.0,8.0,,5,True
+R11473,2025-06-27,20,Mall,Dine-in,Main,Falafel Wrap,3,4.5,13.5,,5,True
+R11474,2025-06-27,20,University,Delivery,Main,Chicken Shawarma,1,6.5,6.5,21,4,True
+R11475,2025-06-27,21,Mall,Takeaway,Drinks,Soft Drink,3,1.5,4.5,,4,True
+R11476,2025-06-27,21,Downtown,Dine-in,Sides,Hummus,2,3.5,7.0,,4,True
+R11477,2025-06-27,22,University,Dine-in,Drinks,Soft Drink,1,1.5,1.5,,4,True
+R11478,2025-06-28,11,Mall,Dine-in,Main,Grilled Chicken Plate,1,11.0,11.0,,5,True
+R11479,2025-06-28,13,Downtown,Delivery,Main,Falafel Wrap,1,4.5,4.5,48,4,True
+R11480,2025-06-28,13,Downtown,Takeaway,Main,Mixed Grill,3,16.0,48.0,,4,True
+R11481,2025-06-28,13,Downtown,Delivery,Dessert,Ice Cream,2,3.0,6.0,55,2,True
+R11482,2025-06-28,15,Downtown,Takeaway,Main,Falafel Wrap,3,4.5,13.5,,5,True
+R11483,2025-06-28,19,University,Dine-in,Main,Chicken Shawarma,2,6.5,13.0,,5,True
+R11484,2025-06-28,20,Mall,Takeaway,Drinks,Soft Drink,3,1.5,4.5,,4,True
+R11485,2025-06-28,23,Downtown,Takeaway,Main,Falafel Wrap,1,4.5,4.5,,4,True
+R11486,2025-06-29,12,Downtown,Delivery,Drinks,Fresh Juice,2,3.0,6.0,52,1,True
+R11487,2025-06-29,12,Mall,Delivery,Main,Grilled Chicken Plate,2,11.0,22.0,43,3,True
+R11488,2025-06-29,13,University,Takeaway,Drinks,Fresh Juice,2,3.0,6.0,,4,True
+R11489,2025-06-29,15,University,Dine-in,Drinks,Soft Drink,2,1.5,3.0,,5,True
+R11490,2025-06-29,15,University,Dine-in,Sides,Fattoush,1,4.0,4.0,,4,True
+R11491,2025-06-29,16,University,Takeaway,Sides,Hummus,1,3.5,3.5,,,False
+R11492,2025-06-29,19,Mall,Dine-in,Main,Chicken Shawarma,2,6.5,13.0,,4,True
+R11493,2025-06-29,20,Mall,Dine-in,Main,Grilled Chicken Plate,5,11.0,55.0,,4,True
+R11494,2025-06-30,12,Downtown,Takeaway,Main,Mixed Grill,1,16.0,16.0,,4,True
+R11495,2025-06-30,13,Downtown,Delivery,Dessert,Kunafa,6,4.5,27.0,38,4,True
+R11496,2025-06-30,13,University,Takeaway,Dessert,Kunafa,2,4.5,9.0,,4,True
+R11497,2025-06-30,14,Downtown,Delivery,Main,Chicken Shawarma,3,6.5,19.5,54,2,True
+R11498,2025-06-30,14,Mall,Dine-in,Sides,Hummus,1,3.5,3.5,,4,True
+R11499,2025-06-30,19,Downtown,Dine-in,Sides,Fries,2,2.5,5.0,,4,True
+R11500,2025-06-30,21,Downtown,Delivery,Main,Falafel Wrap,6,4.5,27.0,55,2,True
